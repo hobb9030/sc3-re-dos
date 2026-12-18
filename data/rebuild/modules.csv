@@ -1,0 +1,228 @@
+start,end,kind,name,functions,unknown_boundaries
+10003,12d40,code,___begtext,132,10010 10190 10320 10780 10f10 116c0 12cd0
+12d40,12ea0,code,main,1,
+12ea0,13050,code,init_game_paths,3,
+13050,13df0,code,gw_fread,10,130b0 13430 13af0
+13df0,14530,code,FUN_00013df0,4,13ff0
+14530,14cd0,code,interface_reset,17,147a0 14900
+14cd0,15040,code,sector_view_reset,5,14fb0
+15040,16040,code,ui_post_event,20,15450 15bc0 15d20
+16040,16280,code,confirm_exit_adventure,4,16130
+16280,16b90,code,ui_draw_panel_title,6,16400 16a20
+16b90,17170,code,ui_draw_help_frame,5,16f40 17060
+17170,1ef80,code,ui_draw_centered_text,90,17fc0 18310 186f0 18c80 18e50 19210 194d0 1e580 1e5d0 1e680 1e870
+1ef80,20ff0,code,galaxy_map_load_icons,33,1f400 1fde0 20500 20bc0
+20ff0,234b0,code,system_view_load_sprites,45,21cb0 227c0 232f0
+234b0,27fe0,code,gui_dispatch_event,113,23680 238b0 23c70 23cc0 23d30 24280 242c0 24340 244b0 244d0 24510 24570 27000 27460 27690 27b00 27bd0 27c70 27f60
+27fe0,283e0,code,digsite_get,13,
+283e0,28840,code,race_get,11,28420 286e0 28760
+28840,29c30,code,system_get,56,28860 28f10 28f50 29020 29270 292a0 292c0 293b0 294f0 295d0 296b0 297d0 29950 299a0 299f0 29a10 29a30
+29c30,2b530,code,fleet_has_ship_type_14,75,2a6c0 2ac30
+2b530,2b9b0,code,planet_compute_bounds,20,2b600 2b8f0
+2b9b0,2d1e0,code,fleets_init_scenario,44,2be70 2bf40 2c130 2c280 2c3a0 2c3f0 2c930 2cda0
+2d1e0,2d6d0,code,ship_pool_init,14,2d3a0 2d600
+2d6d0,2ea30,code,colonies_init_scenario,37,2d820 2db70 2e2f0
+2ea30,387d0,code,game_frame_update,46,2ef20 2fd30 309e0 31b10 32480 32560 335b0 36e40
+387d0,3ce70,code,fleet_get_current_side,18,
+3ce70,3d140,code,melee_fleets_load_both,6,
+3d140,3daf0,code,melee_check_collision,2,
+3daf0,40480,code,sprite_scale_blit,37,3e1f0 3ead0 3eb30 3ed30 3f000
+40480,410a0,code,melee_grid_init,7,
+410a0,41760,code,melee_blit_sprite_scaled,20,
+41760,41a10,code,vec_angle_from_xy,3,419b0
+41a10,41fd0,code,player1_button_state,9,
+41fd0,439f0,code,melee_rand,30,41ff0
+439f0,44f50,code,net_swap16,25,43de0 44ac0
+44f50,46730,code,melee_launch_next_ship,38,456bf 456c8 456e0 459c0 45b20 45ec0 45f90
+46730,49660,code,ship_add_crew_energy,30,478d0 480a0 48290 48610 48c00
+49660,4a420,code,projectile_impact,13,497f0 4a040 4a220 4a3e0
+4a420,50a30,code,FUN_0004a420,135,4a430 4a720 4ae40 4b000 4b8c0 4b900 4bd20 4c290 4c7b0 4c9f0 4cad0 4cc80 4d760 4d7a0 4da80 4dbd0 4e030 4e6c0 4e760 4e8f0 4ea20 4ea70 4ee10 4ee90 4f210 4f3a0 4f5e0 4fae0 4fd60 4ff90 500e0 50120 50400 50550 50800 508a0
+50a30,56330,code,choice_kind,137,50c60 50df0 51490 51bf0 51c30 51f70 52520 52560 52c70 52cb0 53010 53200 53240 532f0 53650 53850 53990 53d50 53e00 546f0 54790 54ab0 54c80 54f80 55130 553a0 55780 55b50 55d80 56140 56230 56260 56290
+56330,58380,code,dialog_text_mode_get,39,56380 57b20 57c90 57d80 57f70 57ff0 58170 582d0
+58380,585f0,code,dialog_slot01_topic,9,
+585f0,58ae0,code,dialog_slot02_topic,15,58a20
+58ae0,58fb0,code,dialog_slot04_topic,23,58ea0
+58fb0,59570,code,dialog_slot06_topic,23,594a0
+59570,599f0,code,dialog_slot07_topic,17,59940
+599f0,5a060,code,dialog_slot08_topic,25,59e50 59ec0 59f60 59ff0
+5a060,5a130,code,dialog_slot09_topic,5,5a120
+5a130,5a710,code,dialog_slot10_topic,43,5a5c0 5a630 5a6f0
+5a710,5bd40,code,dialog_slot11_run,49,5a800 5b880
+5bd40,5be00,code,dialog_slot12_topic,3,
+5be00,5c3e0,code,dialog_slot13_topic,26,5c190 5c210 5c250 5c2a0 5c360
+5c3e0,5c990,code,dialog_slot15_topic,16,5c850
+5c990,5cf30,code,dialog_slot05_16_topic,17,5cd90 5cdf0
+5cf30,5d490,code,dialog_slot18_topic,18,5d1f0 5d2d0
+5d490,5d930,code,dialog_slot19_topic,23,5d870 5d910
+5d930,5dc70,code,dialog_slot20_topic,12,
+5dc70,5de40,code,dialog_slot21_topic,11,
+5de40,5e040,code,dialog_slot17_topic,14,5df70 5e000 5e030
+5e040,5e610,code,dialog_slot22_topic,22,
+5e610,5e950,code,dialog_slot23_topic,13,
+5e950,5ece0,code,dialog_slot14_topic,17,
+5ece0,5f280,code,dialog_slot24_topic,21,5f240
+5f280,5f7f0,code,dialog_slot25_topic,21,5f290 5f5e0 5f6b0 5f760
+5f7f0,5fda0,code,dialog_slot26_topic,14,5fb80 5fc40
+5fda0,601b0,code,dialog_slot27_topic,17,600f0
+601b0,616d3,code,game_over_message,14,601e0 602a0 60330 60740 61410 61450
+616d3,61716,crt,sprintf,,
+61716,61750,crt,rand,,
+61750,647f0,code,set_timer,80,61850 61970 61bf0 61c50 61ea0 61f80 62370 62490 62760 62b90 62c50 62d00 62f20 62fc0 638f0 639b0 63c60 63d20 63e80 64160 646c0
+647f0,64c50,code,pcx_write_rle_pair,5,
+64c50,66a5b,code,init_audio,56,65350 65390 65730 65ae0 65b90 65c90 66310 66330 666c0 66700
+66a5b,66a8a,crt,exit,,
+66a8a,66d70,code,_entry,6,66a8c 66b02 66d1d 66d58
+66d70,66fd5,code,set_ini_base,11,66db0 66eb0 66fd0
+66fd5,67002,crt,time,,
+67002,67024,crt,printf,,
+67024,68150,code,init_mouse,29,67030 67290 67b10 67d00 67f70
+68150,68f10,code,init_text_system,18,68780 68960
+68f10,6a7ae,code,text_contexts_reset,16,690b0 69210 692e0 69520 6a7a9
+6a7ae,6a9fc,crt,open,,
+6a9fc,6aa6f,crt,atexit,,
+6aa6f,6bd6c,code,open_handle,37,6aa70 6aad0 6acf0 6ba60 6bbd0
+6bd6c,6bdb8,crt,memmove,,
+6bdb8,6d380,code,video_shutdown_hook,23,6bdc0 6c0e0 6c210 6cd00 6ce20 6d120
+6d380,6e380,code,move_to,9,6d390 6d3b0 6dc60
+6e380,6e398,crt,set386,,
+6e398,6e421,crt,ltoa,,
+6e421,6e6b1,code,init_picture_cache,4,6e430
+6e6b1,6e6bf,crt,toupper,,
+6e6bf,6e6c0,code,,0,
+6e6c0,6e742,crt,find386,,
+6e742,6e799,crt,atol,,
+6e799,6e823,crt,itoa,,
+6e823,6e824,code,,0,
+6e824,6e841,crt,fchop,,
+6e841,6e842,code,,0,
+6e842,6e868,crt,atan387,,
+6e868,6e876,crt,tolower,,
+6e876,6e880,code,__sys_init_387_emulator,2,6e87b
+6e880,6e8bc,crt,floor,,
+6e8bc,6e8f5,crt,stricmp,,
+6e8f5,707df,code,find_nearest_palette_color,10,6e910 6eb20
+707df,707fa,crt,int386,,
+707fa,7081f,crt,strncpy,,
+7081f,70820,code,,0,
+70820,708c1,crt,cmp386,,
+708c1,75dee,code,AIL_startup,74,70969 709d5 70a7b 70bf7 75bf6 75c20 75cd0
+75dee,75e22,crt,d_getvec,,
+75e22,75e4d,crt,d_setvec,,
+75e4d,77bcf,code,q_frame_decode,2,
+77bcf,785c9,crt,prtf,,
+785c9,78627,crt,localtim,,
+78627,7863e,crt,kbhit,,
+7863e,7865f,code,fprintf,1,
+7865f,7867e,crt,strupr,,
+7867e,78740,crt,strstr,,
+78740,78770,code,FUN_00078740,1,
+78770,78920,code,thunk_FUN_00085a40,3,78911
+78920,78b40,code,music_bank_count,5,
+78b40,791d0,code,adpcm_decoder_new,4,
+791d0,793b4,code,riff_find_chunks,3,
+793b4,79403,crt,cmain386,,
+79403,79404,code,,0,
+79404,7949e,crt,inirt386,,
+7949e,7949f,code,FUN_0007949e,1,
+7949f,79645,crt,initargv,,
+79645,79680,crt,accss,,
+79680,79743,crt,gtctm,,
+79743,79897,crt,mktime,,
+79897,7992d,crt,fprtf,,
+7992d,79946,crt,intx386,,
+79946,79950,code,,0,
+79950,799f3,crt,__stos,,
+799f3,7c02c,code,,36,79a00 79a70 79a80 79b80 79f40 7a040 7a260 7ac00 7b420 7b510 7b6b0 7b780 7b930 7bdc3 7bdf7 7be45 7be56 7bec6 7bf8a 7bf99 7bfa5 7bfb4 7bfc0 7bfcf 7bfe0 7bfef 7bffe
+7c02c,7c054,crt,vsprintf,,
+7c054,7c086,crt,_clse,,
+7c086,7c0a4,crt,isatt,,
+7c0a4,7c0df,crt,seterrno,,
+7c0df,7c151,crt,dosret,,
+7c151,7c1bb,crt,iomode,,
+7c1bb,7c3e8,crt,fopen,,
+7c3e8,7c3f8,code,,0,
+7c3f8,7c53a,crt,fclose,,
+7c53a,7c5a1,crt,setvbuf,,
+7c5a1,7c704,crt,fgetc,,
+7c704,7c8ce,crt,fread,,
+7c8ce,7c972,crt,fputc,,
+7c972,7cb59,crt,fwrite,,
+7cb59,7cc97,crt,fseek,,
+7cc97,7ccc7,crt,ftell,,
+7ccc7,7cd04,crt,filelen,,
+7cd04,7cd09,code,,0,
+7cd09,7cd6c,crt,fgets,,
+7cd6c,7cdca,crt,nfree,,
+7cdca,7ce24,crt,getenv,,
+7ce24,7ce99,crt,sscanf,,
+7ce99,7cf7c,crt,nmalloc,,
+7cf7c,7d320,code,lz_huff_decompress_chunked,3,7cf80 7cfe8 7d1e4
+7d320,7d648,code,set_vga_mode_b7,5,
+7d648,7d65b,crt,error386,,
+7d65b,7d676,code,FUN_0007d65b,1,
+7d676,7d8d1,crt,dosinite,,
+7d8d1,7d955,crt,chk8087,,
+7d955,7d956,code,,0,
+7d956,7d96f,crt,modf387,,
+7d96f,7d997,crt,segread,,
+7d997,7ecf1,code,ail_preference_get_set,36,7d998 7d9a5 7d9b2 7dad8 7db08 7db3b 7ec3d 7ec6a
+7ecf1,7ed0e,crt,setbuf,,
+7ed0e,7ee55,crt,asctime,,
+7ee55,7ee74,crt,strcpy,,
+7ee74,81070,code,,37,7ee80 7efc0 7f510 80220 802e0 80360 804b0 804d0 80500 80580 80590 80690 80720 807fc 80a28 80a54 80a5e 80abc 80d29 80d39 80f4e 81042
+81070,85215,code,ail_xmidi_timer_tick,49,811e0 81410 81740 81f20 82240 82b60 832d0 83360 83a80 83b30 83bb0 83c00 83ec0 83fe0 840d0 84580 84674 84874 848a0 84a55 84a7e 84bf4 84c19 851d9 85203
+85215,854e6,crt,tzset,,
+854e6,85624,crt,gmtime,,
+85624,85a40,code,FUN_00085624,5,8565f 85744 8576c 85a10
+85a40,85a5f,crt,unlnk,,
+85a5f,85a88,crt,strncmp,,
+85a88,85adf,crt,strnicmp,,
+85adf,85af3,code,FUN_00085adf,2,85ae8
+85af3,85b6a,crt,ioalloc,,
+85b6a,85c29,crt,flush,,
+85c29,85c2a,code,,0,
+85c2a,86008,crt,intxa386,,
+86008,86014,code,FUN_00086008,2,8600e
+86014,86113,crt,allocfp,,
+86113,86144,crt,chktty,,
+86144,86178,crt,flushall,,
+86178,8617e,code,FUN_00086178,1,
+8617e,861bf,crt,lseek,,
+861bf,861dc,crt,gtche,,
+861dc,861fb,crt,qread,,
+861fb,863cc,crt,write,,
+863cc,863dd,crt,tell,,
+863dd,863de,code,,0,
+863de,86591,crt,memalloc,,
+86591,87670,code,__LastFree,21,86592 867b4 8688d 868c2 86e9b 87093 870ba 870dd 8711c 874a8 875ec 87663
+87670,88e49,code,FUN_00087670,13,87750 88910 88af8 88b50 88bf0 88c0c 88c14 88d70 88d80
+88e49,88f6e,crt,efgfmt,,
+88f6e,8c1a2,code,caseD_0,80,88f88 89026 8902a 892f4 89364 894bc 894f8 8952a 8aa9e 8aad6 8ab06 8ac72 8ad0b 8ad35 8aee0 8af0a 8b05b 8b0ca 8b110 8b190 8b20f 8b2d6 8b39b 8b4ce 8b528 8b5de 8b741 8b7a7 8b822 8b8e8 8b96c 8bc04 8bdfb 8be05 8be12 8be48 8c01c 8c108 8c15a
+8c1a2,8c2c5,crt,hook387,,
+8c2c5,8c2c6,code,FUN_0008c2c5,1,
+8c2c6,8c2ed,crt,ini87386,,
+8c2ed,8c306,crt,strlen,,
+8c306,8e43d,code,,133,8c308 8c708 8c719 8c725 8c744 8c758 8c777 8c78b 8c7a8 8c7ba 8c7d7 8c7e9 8c7fd 8c80c 8c822 8c833 8c854 8c86a 8c88b 8c8a1 8c8c6 8c8e0 8c905 8c91f 8c942 8c95a 8c97d 8c995 8c9bc 8c9d8 8c9ff 8ca1b 8ca48 8ca70 8cac9 8cb17 8cb70 8cbbe 8cc15 8cc61 8ccb8 8cd04 8cd34 8cd5f 8cd91 8cdbe 8ce19 8ce69 8cec4 8cf14 8cf73 8cfc7 8d026 8d07a 8d0d7 8d129 8d186 8d1d8 8d239 8d28f 8d2f0 8d346 8d367 8d38b 8d3bd 8d3ef 8d413 8d43a 8d46e 8d4a2 8d4be 8d4dd 8d504 8d52b 8d54a 8d56c 8d595 8d5be 8d5ea 8d619 8d659 8d699 8d6cb 8d700 8d742 8d784 8d7ab 8d7d5 8d80a 8d83f 8d86c 8d89c 8d8d3 8d90a 8d926 8d94c 8d976 8d9a1 8d9cb 8d9f6 8da20 8da5a 8da9d 8dae1 8db24 8db68 8db8d 8dbc2 8dbfa 8dc33 8dc6b 8dca4 8dccb 8dcfc 8dd34 8dd6d 8dda5 8ddde 8de16 8de5e 8deaf 8df01 8df52 8dfa4 8dfd7 8e01a 8e060 8e0a7 8e0ed 8e134 8e34f 8e3e2 8e40e
+8e43d,8e45f,crt,xmsg,,
+8e45f,8e4d7,crt,initfile,,
+8e4d7,8e53a,crt,ioexit,,
+8e53a,8e5b6,crt,qwrit,,
+8e5b6,8e5fe,crt,stk386,,
+8e5fe,8e6d2,crt,setenvp,,
+8e6d2,8e71e,crt,fdfs386,,
+8e71e,8e72e,code,,0,
+8e72e,8e8af,crt,sbrk386,,
+8e8af,8e911,crt,fmemmove,,
+8e911,8f0b5,code,,5,8e920 8ea08
+8f0b5,8f454,crt,ftos,,
+8f454,8f5fd,crt,strtod,,
+8f5fd,8f623,crt,enterdb,,
+8f623,8f8dd,code,,1,8f630
+8f8dd,8f961,crt,nan_inf,,
+8f961,8fa89,crt,scale,,
+8fa89,8fc6f,crt,cvt,,
+8fc6f,8fc70,code,,0,
+8fc70,8fd9c,crt,amodf386,,
+8fd9c,8ff62,crt,i64ts386,,
+8ff62,8ffd1,crt,frexp,,
+8ffd1,91935,code,FUN_0008ffd1,42,9009a 9011a 90178 9022b 9025d 90317 9038a 904b2 9076f 90778 90791 907bd 9080e 90838 908ac 908b3 908d1 908ef 90938 90a0b 90af1 90b72 90b87 90bc6 90c5d 90d49 90dfe 90ef9 91291 912d5 9133d 9155a 917c0 91851 9187d 9192f

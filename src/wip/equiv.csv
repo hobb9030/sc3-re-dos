@@ -1,0 +1,183 @@
+function,draft,behaviour,coverage %,check,runs / note
+artifact_activate_mmrnmhrm_device,wip/artmmrn.c,equivalent,88,good,"2 fault, 3 limit, 295 ok"
+cd_spin_up,wip/cdfind.c,equivalent,92,good,300 ok
+sub_04a720,wip/chmmrwip.c,equivalent,87,good,"22 fault, 5 limit, 273 ok"
+sub_04abe0,wip/chmmrwip.c,equivalent,66,partial,"151 fault, 106 limit, 43 ok"
+colony_draw_object_counts,wip/colvwip.c,equivalent,95,good,300 ok
+colony_view_handle_event,wip/colvwip.c,equivalent,81,good,300 ok
+colony_find,wip/colwip.c,equivalent,90,good,"2 fault, 298 ok"
+digsite_advance,wip/digwip.c,equivalent,50,partial,300 ok
+dialog_slot04_topic,wip/dlg04tp.c,equivalent,96,good,300 ok
+ui_choice_list_screen,wip/dlglist.c,equivalent,57,partial,"11 limit, 289 ok"
+draw_line,wip/drawwip.c,equivalent,79,good,"15 limit, 285 ok"
+fill_rect_engine,wip/drawwip.c,equivalent,95,good,300 ok
+sub_014d80,wip/encmewip.c,equivalent,98,good,"101 fault, 2 limit, 197 ok"
+fleet_enter_system,wip/fleetwip.c,equivalent,80,good,"14 fault, 4 limit, 282 ok"
+fleet_set_destination,wip/fleetwip.c,equivalent,97,good,"117 limit, 183 ok"
+galaxy_map_redraw,wip/galdrwip.c,equivalent,98,good,"9 fault, 291 ok"
+galaxy_map_filter_key,wip/galevwip.c,equivalent,32,weak,300 ok
+galaxy_map_handle_event,wip/galevwip.c,equivalent,50,partial,"2 fault, 298 ok"
+galaxy_draw_fuel_icons,wip/galicwip.c,equivalent,91,good,300 ok
+galaxy_draw_star_info,wip/galinwip.c,equivalent,97,good,"29 fault, 271 ok"
+galaxy_draw_route_line,wip/galmawip.c,equivalent,95,good,"13 fault, 287 ok"
+galaxy_draw_target_marker,wip/galmawip.c,equivalent,96,good,"228 fault, 72 ok"
+galaxy_project_stars,wip/galmawip.c,equivalent,98,good,"5 fault, 295 ok"
+gui_draw_deferred,wip/guiwip.c,equivalent,92,good,300 ok
+gui_draw_tooltip,wip/guiwip.c,equivalent,30,weak,"4 fault, 296 ok"
+bar_set_value,wip/guiwip2.c,equivalent,91,good,300 ok
+gui_group_draw,wip/guiwip2.c,equivalent,98,good,"33 fault, 267 ok"
+gui_group_push,wip/guiwip2.c,equivalent,98,good,300 ok
+slider_ptr,wip/guiwip2.c,equivalent,66,partial,300 ok
+slider_set_max,wip/guiwip2.c,equivalent,96,good,300 ok
+slider_set_value,wip/guiwip2.c,equivalent,91,good,300 ok
+widget2_ptr_checked,wip/guiwip2.c,equivalent,72,good,300 ok
+text_decompress,wip/gwfilwip.c,equivalent,72,good,"36 limit, 264 ok"
+text_get,wip/gwfilwip.c,equivalent,92,good,"10 limit, 290 ok"
+sub_013fb0,wip/halfswip.c,equivalent,48,partial,300 ok
+sub_013ff0,wip/halfswip.c,equivalent,77,good,300 ok
+hyper_melee_screen,wip/hmscrwip.c,equivalent,93,good,"4 fault, 296 ok"
+joy1_button_state,wip/inputwip.c,equivalent,93,good,300 ok
+joy2_button_state,wip/inputwip.c,equivalent,94,good,300 ok
+joy_read,wip/inputwip.c,equivalent,97,good,300 ok
+melee_poll_player_input,wip/inputwip.c,equivalent,92,good,"83 fault, 6 limit, 211 ok"
+mouse_button_state,wip/inputwip.c,equivalent,93,good,300 ok
+ipx_exchange_frames,wip/ipxwip.c,equivalent,68,partial,"2 limit, 298 ok"
+net_ipx_handshake,wip/ipxwip.c,equivalent,46,partial,"2 fault, 298 ok"
+melee_check_collision,wip/mcollwip.c,equivalent,7,weak,300 ok
+present_with_cursor,wip/mcurwip.c,equivalent,85,good,300 ok
+set_mouse_track,wip/mcurwip.c,equivalent,3,weak,300 ok
+melee_device_setup_dialogs,wip/mdevswip.c,equivalent,94,good,"17 fault, 10 limit, 273 ok"
+game_frame_update,wip/meleewip.c,no verdict,84,,"40 runs, all hit the instruction limit"
+mem_compact,wip/memwip.c,equivalent,91,good,"17 fault, 283 ok"
+mem_find_space,wip/memwip.c,equivalent,64,partial,300 ok
+mem_largest_free,wip/memwip.c,equivalent,91,good,"1 fault, 14 limit, 285 ok"
+mem_total_free,wip/memwip.c,equivalent,91,good,"1 fault, 14 limit, 285 ok"
+melee_draw_bar_segments,wip/mentiwp3.c,equivalent,97,good,300 ok
+ui_main_menu_setup,wip/menuwip.c,equivalent,96,good,300 ok
+fleet_ship_slot_grab,wip/mfgrbwip.c,equivalent,98,good,300 ok
+fleet_catalogue_update_row_labels,wip/mfltwip.c,equivalent,98,good,"35 fault, 265 ok"
+fleet_draw_ship_slot,wip/mfltwip.c,equivalent,86,good,"3 fault, 297 ok"
+melee_fleet_list_navigate,wip/mfnavwip.c,equivalent,98,good,300 ok
+fleet_catalogue_scroll,wip/mfscrwip.c,equivalent,94,good,300 ok
+melee_fleet_setup_screen,wip/mfsetwip.c,equivalent,97,good,"21 fault, 279 ok"
+melee_draw_hud_ships,wip/mhudwip.c,equivalent,97,good,"20 fault, 12 limit, 268 ok"
+melee_iso_project,wip/misowip.c,equivalent,98,good,"242 limit, 58 ok"
+melee_render_iso_scene,wip/misowp2.c,equivalent,32,weak,"23 fault, 266 limit, 11 ok - mostly hits the instruction limit"
+melee_fleet_generate,wip/mlaunwip.c,equivalent,99,good,300 ok
+melee_launch_next_ship,wip/mlaunwip.c,equivalent,99,good,"2 fault, 4 limit, 294 ok"
+modem_serial_settings_dialog,wip/mmodmwip.c,equivalent,99,good,300 ok
+melee_sprites_overlap,wip/mpixwip.c,equivalent,16,weak,300 ok
+melee_render_2d_scene,wip/mrendwip.c,equivalent,38,weak,"85 fault, 160 limit, 55 ok"
+sub_048610,wip/mshaiwip.c,equivalent,83,good,"52 fault, 248 ok"
+ship_spawn_explosion,wip/mshipwip.c,equivalent,97,good,300 ok
+melee_ship_select_screen,wip/mshslwip.c,equivalent,88,good,"28 limit, 272 ok"
+ship_apply_thrust,wip/mthrust.c,equivalent,88,good,"25 fault, 275 ok"
+net_sync_control_state,wip/netwip.c,equivalent,31,weak,300 ok
+net_melee_frame_sync,wip/netwip2.c,equivalent,24,weak,"11 fault, 25 limit, 264 ok"
+orbit_open_ship_crew,wip/orbdlgwp.c,equivalent,95,good,"7 fault, 293 ok"
+orbit_draw_resource_counters,wip/orbdrwip.c,equivalent,97,good,300 ok
+orbit_drag_clear,wip/orbevwip.c,equivalent,16,weak,300 ok
+orbit_view_handle_event,wip/orbevwip.c,equivalent,10,weak,300 ok
+orbit_object_menu,wip/orbopwip.c,equivalent,77,good,"225 fault, 5 limit, 70 ok"
+orbit_open_create_colony,wip/orbopwip.c,equivalent,98,good,300 ok
+orbit_open_crew_transfer_race,wip/orbopwip.c,equivalent,89,good,300 ok
+orbit_open_site_transfer,wip/orbopwip.c,equivalent,99,good,300 ok
+orbit_open_crew_transfer,wip/orbtrwip.c,equivalent,99,good,300 ok
+orbit_open_ru_transfer,wip/orbtrwip.c,equivalent,96,good,300 ok
+orbit_view_build_lists,wip/orbviwip.c,equivalent,74,good,"81 limit, 219 ok"
+orbit_view_refresh_colony_markers,wip/orbviwip.c,equivalent,95,good,300 ok
+orbit_view_refresh_ship_slots,wip/orbviwip.c,equivalent,83,good,"81 limit, 219 ok"
+planet_ordinal_in_system,wip/planwip.c,equivalent,92,good,300 ok
+planet_richest_owner,wip/planwip.c,equivalent,95,good,300 ok
+planet_richest_side,wip/planwip.c,equivalent,95,good,300 ok
+plasma_map_generate,wip/plaswip.c,equivalent,99,good,"67 fault, 101 limit, 132 ok"
+load_player_configs,wip/plcfgwip.c,equivalent,89,good,300 ok; FIXED 30.11: the serial port check is unsigned (the port has the old code)
+rng_seed_from_time,wip/plcfgwip.c,equivalent,68,partial,300 ok
+sub_049660,wip/projwip.c,equivalent,83,good,"75 fault, 10 limit, 215 ok"
+sub_0497f0,wip/projwip.c,equivalent,89,good,"75 fault, 10 limit, 215 ok"
+sub_04a3e0,wip/projwip.c,equivalent,87,good,"27 fault, 273 ok"
+sub_04a220,wip/projwp2.c,equivalent,77,good,"28 fault, 272 ok; FIXED 30.11: s->flags &= 0x7F belongs inside if (wait2 == 0) (the port has the old code)"
+race_get_kind,wip/racewip.c,equivalent,92,good,300 ok
+race_planet_suitability,wip/racewip.c,equivalent,61,partial,300 ok
+melee_draw_circle,wip/radiowip.c,equivalent,99,good,300 ok
+enum_save_files,wip/savdlwip.c,equivalent,60,partial,"4 fault, 296 ok"
+ui_confirm_yes_no,wip/savdlwip.c,no verdict,,,too slow (waits for input)
+ui_input_name_dialog,wip/savdlwip.c,equivalent,95,good,300 ok
+ui_select_from_list,wip/savdlwip.c,equivalent,99,good,300 ok
+joystick_axis_setup,wip/setupwip.c,equivalent,98,good,300 ok
+sfx_fade,wip/sndwip.c,equivalent,98,good,300 ok
+voice_enable,wip/sndwip.c,equivalent,90,good,300 ok
+sprite_free,wip/sprfree.c,equivalent,91,good,300 ok
+load_sprite_sequence,wip/sprseq.c,equivalent,97,good,"5 fault, 295 ok"
+sub_011f80,wip/storywp2.c,equivalent,75,good,300 ok
+sub_011fb0,wip/storywp2.c,equivalent,91,good,300 ok
+draw_window_separator,wip/svdrawip.c,equivalent,96,good,300 ok
+system_view_draw_planet_labels,wip/svlabwip.c,equivalent,90,good,"1 fault, 299 ok"
+system_view_pick_planet,wip/svpicwip.c,equivalent,100,good,300 ok
+system_view_pick_radar_fleet,wip/svpicwip.c,equivalent,74,good,300 ok
+system_view_draw_radar,wip/svradwip.c,equivalent,84,good,"39 limit, 261 ok"
+system_view_build_planet_list,wip/sysviwip.c,equivalent,97,good,300 ok
+text_box_open,wip/tctxout.c,equivalent,86,good,300 ok
+text_msgbox,wip/tctxout.c,equivalent,93,good,300 ok
+text_wrap_height,wip/tctxout.c,equivalent,97,good,"159 limit, 141 ok"
+text_context_newline,wip/tctxwip.c,equivalent,97,good,300 ok
+text_context_write,wip/txtwip2.c,equivalent,92,good,"6 fault, 16 limit, 278 ok"
+text_printf,wip/txtwip2.c,equivalent,78,good,"300 ok; a lone ""%"" format reads past the string in the original"
+ui_widget_run_button,wip/uibtnwip.c,equivalent,98,good,"190 limit, 110 ok"
+sub_015040,wip/uishawip.c,equivalent,98,good,300 ok
+sub_015360,wip/uishawip.c,equivalent,92,good,300 ok
+draw_circle_tinted,wip/uivolwip.c,equivalent,99,good,300 ok
+ui_volume_control,wip/uivolwip.c,equivalent,94,good,"4 limit, 296 ok"
+ui_widget_draw,wip/uiwip.c,equivalent,83,good,300 ok
+ui_widget_set_label,wip/uiwip.c,equivalent*,,weak,"differs only in the undefined return when color == 12 (no return statement, W107)"
+fix_to_str,wip/vecwip.c,equivalent,92,good,300 ok; calls ltoa as the original (was itoa: same behaviour)
+isqrt32,wip/vecwip.c,equivalent,78,good,300 ok
+blit_clipped,wip/vidwip.c,equivalent,83,good,300 ok
+blit_engine,wip/vidwip.c,equivalent,71,good,300 ok
+blit_surface_raw,wip/vidwip.c,equivalent,72,good,300 ok
+expand_page_to_24bit,wip/vidwip.c,equivalent,99,good,"64 limit, 236 ok"
+present_screen_cursor,wip/vidwip.c,equivalent,76,good,"13 fault, 287 ok"
+sub_04b000,wip/w4b0wip.c,equivalent,99,good,"25 fault, 275 ok"
+sub_04b9c0,wip/w4b9wip.c,equivalent,90,good,"114 fault, 69 limit, 117 ok"
+sub_04be30,wip/w4bdwip.c,equivalent,82,good,"27 fault, 273 ok"
+sub_04c420,wip/w4bdwip.c,equivalent,77,good,"48 fault, 83 limit, 169 ok"
+sub_04cc90,wip/w4cawip.c,equivalent,70,good,"46 fault, 100 limit, 154 ok"
+sub_04d1c0,wip/w4cawip.c,equivalent,99,good,"3 fault, 297 ok"
+sub_04d560,wip/w4cawip.c,equivalent,96,good,"25 fault, 275 ok"
+sub_04d8a0,wip/w4d7wip.c,equivalent,97,good,300 ok
+sub_04dd70,wip/w4dbwip.c,equivalent,71,good,"69 fault, 231 ok"
+sub_04e030,wip/w4dbwip.c,equivalent,14,weak,300 ok
+sub_04e390,wip/w4dbwip.c,equivalent,92,good,"102 fault, 198 ok"
+sub_04e8f0,wip/w4e7wip.c,equivalent,42,partial,"27 fault, 273 ok"
+sub_04ea20,wip/w4e7wip.c,equivalent,25,weak,300 ok
+sub_04f410,wip/w4eewip.c,equivalent,97,good,300 ok
+sub_04f5e0,wip/w4f5wip.c,equivalent,98,good,"32 fault, 268 ok"
+sub_04fd60,wip/w4fdwip.c,equivalent,98,good,"27 fault, 273 ok"
+sub_050220,wip/w5012wip.c,equivalent,97,good,300 ok
+sub_050550,wip/w5055wip.c,equivalent,97,good,"53 fault, 159 limit, 88 ok"
+sub_050b70,wip/w50a3wip.c,equivalent,55,partial,"118 fault, 129 limit, 53 ok"
+sub_051b10,wip/w50a3wip.c,equivalent,98,good,"15 fault, 285 ok"
+sub_051000,wip/w50c6wip.c,equivalent,95,good,"100 fault, 124 limit, 76 ok"
+sub_051660,wip/w50c6wip.c,equivalent,45,partial,"12 fault, 288 ok"
+sub_051f80,wip/w51c3wip.c,equivalent,98,good,"27 fault, 273 ok"
+sub_052590,wip/w5256wip.c,equivalent,98,good,300 ok
+sub_0528c0,wip/w5256wip.c,equivalent,97,good,"94 fault, 206 ok"
+sub_053020,wip/w52cbwip.c,equivalent,99,good,"8 fault, 292 ok"
+sub_0532f0,wip/w5324wip.c,equivalent,90,good,"114 fault, 69 limit, 117 ok"
+sub_053b90,wip/w5399wip.c,equivalent,96,good,"80 fault, 132 limit, 88 ok"
+sub_053f60,wip/w53e0wip.c,equivalent,91,good,"41 fault, 259 ok"
+sub_0543c0,wip/w53e0wip.c,equivalent,99,good,"25 fault, 275 ok"
+sub_054790,wip/w5479wip.c,equivalent,97,good,300 ok
+sub_054960,wip/w5479wip.c,equivalent,71,good,"59 fault, 241 ok"
+sub_0554c0,wip/w5513wip.c,equivalent,96,good,300 ok
+widget1_handle_event,wip/widg14wp.c,equivalent,84,good,"5 fault, 295 ok"
+widget1_ptr,wip/widg1wip.c,n/a,,,not a function: a tail of widget1_ptr_checked
+widget3_drag_update,wip/widg35wp.c,equivalent,97,good,300 ok
+widget3_thumb_rect,wip/widg35wp.c,equivalent,98,good,300 ok
+widget4_draw_one,wip/widg44wp.c,equivalent,95,good,"1 limit, 299 ok"
+widget4_hit_test,wip/widg44wp.c,equivalent,97,good,"2 fault, 298 ok"
+widget5_draw_one,wip/widg55wp.c,equivalent,98,good,"2 fault, 298 ok"
+widget5_ptr,wip/widg5wip.c,n/a,,,not a function: a tail of widget5_ptr_checked
+widget6_ptr,wip/widg6wip.c,equivalent,50,partial,300 ok
+widget1_draw_one,wip/widgwip2.c,equivalent,78,good,"45 fault, 255 ok"
+widget3_draw_one,wip/widgwip2.c,equivalent,98,good,300 ok
