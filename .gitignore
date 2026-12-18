@@ -1,0 +1,52 @@
+# rebuild output - made from YOUR copy of SC3.EXE, never committed
+/build/
+/out/
+/out_*/
+/tmp/
+
+# python caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# the game itself and anything derived from it (see LEGAL.md)
+/sc3_game/
+/sc3_data/
+/sc3_assets/
+/SC3_analysis/
+/milestones/
+*.EXE
+*.exe
+*.EX_
+*.PIF
+*.DLL
+*.dll
+*.PIC
+*.pic
+*.Q
+*.VOC
+*.voc
+*.XMI
+*.xmi
+*.FNT
+*.fnt
+*.FLC
+*.flc
+*.BMP
+*.bmp
+*.SAV
+*.sav
+RESTART.DAT
+SC3STR.DAT
+LEGEND.INI
+*.wav
+*.mid
+*.raw
+
+# editors / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini

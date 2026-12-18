@@ -1,0 +1,22 @@
+# Files of the src_reconstructed tree that the generator does NOT overwrite.
+# One path per line, relative to src_reconstructed; a trailing mask is allowed:
+#   game/dialog/dialog_say_line.c
+#   game/qvideo/*
+# Edits in these files survive repeated gen_sources.py runs.
+
+# annotation completed by hand: the generator truncated the source comment mid-token
+game/melee/plasma_map_sample.c
+
+# The prototype headers carry annotations completed by hand from the full
+# `notes/names_*.csv` text (the generator used to cut them at the first comma in a
+# CSV row). A regeneration would replace those English comments with the short
+# Russian forms, so the whole directory is protected.
+include/*
+
+# Note about the per-function files under game/: their in-body provenance comment
+# (`/* [V] <func> - … (names_<module>.csv) */`) is part of the verbatim decompiler
+# body, so it is copied from the export — in Russian — on every run. That makes the
+# whole tree non-regenerable in place, not just the handful of blocks finished by
+# hand here: regenerate into a scratch directory (see the README section
+# "Regenerating: read this first") and port the changes you want.
+

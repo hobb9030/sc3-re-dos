@@ -1,0 +1,1006 @@
+addr,name,kind,note
+58460,dialog_slot01_choices,func,(dlg01.c)
+587a0,dialog_slot02_choices,func,(dlg02.c)
+58bd0,dialog_slot04_choices,func,(dlg04.c)
+58d50,dialog_slot04_after,func,called by dialog_slot04_run after the tree: advances dat_0b48b2 along dat_0dba20 (dlg04.c)
+59120,dialog_slot06_choices,func,(dlg06.c)
+59640,dialog_slot07_choices,func,(dlg07.c)
+59b30,dialog_slot08_choices,func,(dlg08.c)
+5a0a0,dialog_slot09_choices,func,empty (race 9 has no choices to set); dialog_slot09_topic falls through to its ret
+5a110,dialog_slot09_set_met,func,race_set_met(9); missed by Ghidra
+5a1a0,dialog_slot10_choices,func,(dlg10.c)
+5bd70,dialog_slot12_choices,func,(dlg12.c)
+5bed0,dialog_slot13_choices,func,(dlg13.c)
+5c500,dialog_slot15_choices,func,(dlg15.c)
+5caf0,dialog_slot05_16_choices,func,(dlg16.c)
+5cd30,sub_05cd30,func,missed by Ghidra (dlg16.c)
+5cd60,sub_05cd60,func,missed by Ghidra (dlg16.c)
+5cde0,sub_05cde0,func,missed by Ghidra (dlg16.c)
+5cfd0,dialog_slot18_choices,func,(dlg18.c)
+5d2c0,sub_05d2c0,func,missed by Ghidra (dlg18.c)
+5d540,dialog_slot19_choices,func,(dlg19.c)
+5da40,dialog_slot20_choices,func,(dlg20.c)
+5dd20,dialog_slot21_choices,func,(dlg21.c)
+5de50,dialog_slot17_choices,func,(dlg17.c)
+5e1c0,dialog_slot22_choices,func,(dlg22.c)
+5e720,dialog_slot23_choices,func,(dlg23.c)
+5e9f0,dialog_slot14_choices,func,(dlg14.c)
+5ee10,dialog_slot24_choices,func,(dlg24.c)
+5f3e0,dialog_slot25_choices,func,(dlg25.c)
+5f900,dialog_slot26_choices,func,(dlg26.c)
+5fe70,dialog_slot27_choices,func,(dlg27.c)
+66ec0,file_getc,func,int (int fh): one byte of a file; thunk to 0x6AC90
+66f00,file_read,func,"(int fh, void *buf, unsigned n); Ghidra: read_handle (name used twice)"
+66fd0,file_close,func,(int fh); Ghidra: close_handle (name used twice)
+685e0,load_font_palette,func,void (int n): palette section of font file n -> palette_lut; missed by Ghidra
+68760,set_tab_width,func,"int (int w): sets the tab width if > 0, returns the old one; missed by Ghidra"
+688a0,get_text_pos,func,"void (int *x, int *y); missed by Ghidra"
+6b980,mem_alloc,func,void **(unsigned size): movable memory handle
+6ba60,mem_free,func,(void **handle)
+aee8c,interface_running,data,Ghidra: undefined1
+aee94,interface_depth,data,Ghidra: undefined4
+aee98,interface_pending_mode,data,Ghidra: undefined1
+aee99,interface_mode,data,Ghidra: undefined1
+b3344,ui_menu2_count,data,Ghidra: undefined4
+b3360,digsite_table,data,Ghidra: undefined2
+b3640,race_table,data,Ghidra: undefined2
+b3ae8,star_system_table,data,Ghidra: pointer
+b49c0,object_table,data,Ghidra: undefined2
+b5a90,planet_table,data,names_data.csv
+c0b68,battle_matrix,data,names_data.csv
+c0eb8,fleet_array,data,Ghidra: undefined4
+c10a4,colony_list,data,struct colony *: the colonies (0x50 bytes each)
+c139c,ui_button_count,data,Ghidra: undefined4
+c37b8,dialog_text_table,data,names_data.csv
+cb456,dialog_flags_nodes,data,names_data.csv
+cc204,dialog_node_table,data,names_data.csv
+d2f70,dialog_callback_table,data,Ghidra: undefined *
+d3336,dialog_flags_choices,data,names_data.csv
+d4214,dialog_choice_table,data,names_data.csv
+d7eb6,dialog_flags_lists,data,names_data.csv
+d844c,dialog_list_table,data,names_data.csv
+da040,dialog_race_char,data,Ghidra: undefined1
+da042,dialog_voice_enabled,data,Ghidra: undefined1
+da043,dialog_clip_enabled,data,Ghidra: undefined1
+da044,dialog_text_only,data,Ghidra: undefined1
+da046,dialog_portrait_key,data,Ghidra: undefined2
+da048,dialog_portrait_table,data,Ghidra: undefined1
+da1bc,dialog_clip_table,data,Ghidra: undefined1
+db780,race_dialog_table,data,Ghidra: undefined1
+db960,dialog_choice_count,data,Ghidra: undefined4
+db964,dialog_choice_scroll,data,Ghidra: undefined2
+db966,dialog_choice_last_visible,data,Ghidra: undefined2
+dbc7c,q_file,data,Ghidra: undefined4
+dbc84,q_read_offset,data,"int: where the next frame chunk goes in q_data; Ghidra: q_chunk_offset"
+dbc98,q_data,data,Ghidra: undefined4
+dbc9c,q_background,data,Ghidra: undefined4
+dc0b4,ini_text_size,data,Ghidra: undefined4
+dc0b8,ini_text,data,Ghidra: undefined4
+dc0bc,graphics_mode,data,"int: set_graphics_mode; its low byte is part of the font cache key"
+dc0e0,palette_dirty,data,"int, palette_lut changed"
+dc0fc,mdi_driver_installed,data,Ghidra: undefined1
+dc0fd,dig_driver_installed,data,Ghidra: undefined1
+dc0fe,voice_available,data,Ghidra: undefined1
+dc0ff,music_on,data,Ghidra: undefined1
+dc100,sound_on,data,Ghidra: undefined1
+dc101,voice_on,data,Ghidra: undefined1
+dc102,music_level,data,Ghidra: undefined1
+dc103,sound_level,data,Ghidra: undefined1
+dc104,voice_level,data,Ghidra: undefined1
+dc108,music_bank_handle,data,Ghidra: undefined4
+dc110,sound_bank_handle,data,Ghidra: undefined4
+dc114,voice_count,data,Ghidra: undefined4
+dc118,voice_dir,data,Ghidra: undefined4
+dc11c,voice_buf,data,(sound.c) void *[2]: the two halves of the voice double buffer; Ghidra: undefined4
+dc12c,audio_slot_pool,data,Ghidra: undefined2
+dc302,draw_depth,data,Ghidra: undefined2
+dc6c0,video_mode,data,Ghidra: undefined2
+dc6c2,screen_pitch,data,Ghidra: undefined2
+dc6c4,screen_surface,data,names_data.csv
+dc72a,draw_color,data,Ghidra: undefined2
+dc748,switchdataD_000dc748,data,Ghidra: pointer
+dc768,switchdataD_000dc768,data,Ghidra: pointer
+dc788,switchdataD_000dc788,data,Ghidra: pointer
+dc7a8,switchdataD_000dc7a8,data,Ghidra: pointer
+dc8dc,q_dispatch_tables,data,Ghidra: pointer
+dc8fc,switchdataD_000dc8fc,data,Ghidra: pointer
+dc91c,switchdataD_000dc91c,data,Ghidra: pointer
+dc93c,switchdataD_000dc93c,data,Ghidra: pointer
+dc95c,switchdataD_000dc95c,data,Ghidra: pointer
+dc97c,switchdataD_000dc97c,data,Ghidra: pointer
+dc99c,switchdataD_000dc99c,data,Ghidra: pointer
+dc9bc,switchdataD_000dc9bc,data,Ghidra: pointer
+dc9dc,switchdataD_000dc9dc,data,Ghidra: pointer
+dc9fc,switchdataD_000dc9fc,data,Ghidra: pointer
+dca1c,switchdataD_000dca1c,data,Ghidra: pointer
+dca3c,q_delta_dispatch,data,Ghidra: pointer
+dd65c,__iob,data,"FILE[], Watcom C library (sizeof(FILE) = 0x1A): stderr = 0xDD690"
+df930,event_queue,data,Ghidra: undefined4
+dfa30,queue_count,data,Ghidra: undefined4
+e3568,ui_menu2_bar,data,names_data.csv
+e5820,world_day,data,Ghidra: undefined4
+e5824,world_time,data,Ghidra: undefined4
+e5874,tooltip_sprite,data,Ghidra: undefined4
+e5894,ui_button_bar,data,Ghidra: undefined4
+e5e40,tooltip_hover,data,Ghidra: undefined2
+fa0b0,dialog_choice_rows,data,Ghidra: undefined2
+fa1f0,dialog_text_rect_x1,data,Ghidra: undefined4
+fa1f4,dialog_text_rect_y1,data,Ghidra: undefined4
+fa1f8,dialog_text_rect_x2,data,Ghidra: undefined4
+fa1fc,dialog_text_rect_y2,data,Ghidra: undefined4
+fa200,dialog_viewport_x,data,Ghidra: undefined2
+fa202,dialog_viewport_y,data,Ghidra: undefined2
+fa208,dialog_text_font,data,Ghidra: undefined2
+fa210,q_rect,data,"unsigned short[4]: cell rectangle of a frame (x, y, x2, rows); Ghidra: q_subrect_fields"
+102218,q_patterns,data,Ghidra: undefined4
+114f18,q_dec_a,data,"unsigned long: decoder start cell (low word) and size; Ghidra: q_cell_cursor"
+114f28,q_prev_cells,data,"unsigned char **: cell table of the background; Ghidra: q_prev_cell_table"
+114f2c,q_screen,data,"unsigned char *: screen address of the movie; Ghidra: q_viewport"
+114f48,q_header,data,Ghidra: undefined2
+114f90,cmdline_overrides,data,Ghidra: undefined1
+11501c,palette_lut,data,"unsigned char[768], RGB palette (Ghidra: palette_lut)"
+115404,text_y,data,"int, text position y (set_text_pos 2nd arg, xor_rect y)"
+115408,cursor_visible,data,"int, text cursor shown"
+11540c,text_x,data,"int, text position x"
+115410,cur_font,data,struct font * (font.c)
+115414,tab_width,data,"int, width of \t (font.c)"
+115418,text_color,data,"int, text colour (15 at start)"
+11541c,outline_color,data,"int, outline colour, -1 = none (glyphs 1 px wider otherwise)"
+115420,text_bg,data,"int, text background, -1 = transparent"
+115424,cursor_w,data,"int, text cursor width (set by load_font)"
+115428,cursor_half_h,data,"int, cursor_h / 2"
+11542c,cursor_half_w,data,"int, cursor_w / 2"
+115430,cursor_h,data,"int, text cursor height (set by load_font)"
+115434,font_cache,data,"struct font[2], 0x1B bytes each (font.c)"
+117de0,ail_preferences,data,Ghidra: undefined4
+117e0c,ail_pref_midi_timer_rate,data,Ghidra: undefined4
+117e8c,ail_active_sequence,data,Ghidra: undefined4
+5a710,dialog_slot11_topic,func,(dlg11.c)
+5a720,dialog_slot11_choices,func,(dlg11.c)
+5a7f0,sub_05a7f0,func,missed by Ghidra (dlg11.c)
+57c50,dialog_race_has_no_class,func,"char (void): race_get_class(dialog_race_char) == 0, a dialog tree predicate; missed by Ghidra (dlgmain.c)"
+57c70,dialog_race_clear_class,func,"void (void): race_set_class(dialog_race_char, 0); missed by Ghidra (dlgmain.c)"
+57f10,dialog_clip_reopen,func,void (void): reopen the current dialog clip from the start; missed by Ghidra (dlgmain.c)
+57f50,dialog_clip_set_after,func,void (void (*fn)(void)): callback after each clip frame; missed by Ghidra (dlgmain.c)
+57f60,dialog_clip_set_before,func,void (void (*fn)(void)): callback before each clip frame; missed by Ghidra (dlgmain.c)
+da03e,dialog_fight,data,char: dialog ended with a fight (dialog_end_and_fight)
+da03f,dialog_game_over,data,char: dialog ended with game over (dialog_end_game_over)
+db95c,dialog_nested,data,char: a dialog started by dialog_run_nested (no pictures and clips)
+db95d,dialog_nested_fullscreen,data,char: interface was already in mode 3 at dialog_run_nested
+db968,dialog_clip_current,data,int: number of the open dialog clip, 0 = none
+db96c,dialog_clip_after,data,void (*)(void): see dialog_clip_set_after
+db970,dialog_clip_before,data,void (*)(void): see dialog_clip_set_before
+fa150,dialog_list_rect,data,"int[4]: x1, y1, x2, y2 of the answer list"
+fa160,dialog_saved_palette,data,unsigned char[0x90]: palette_lut saved by dialog_palette_save
+fa204,dialog_picture,data,int: background picture of the dialog screen
+601e0,game_over_screen,func,(gameover.c) game over text on picture 1 until a key; game_over_show falls through into it
+dbc24,game_over_messages,data,char*[22]: game over texts
+60330,q_movie_init,func,"(qmovie.c) (x, y, palette): allocate q_data, AUDIOLAG setting"
+60720,q_set_background,func,(qmovie.c) background picture of a movie
+616b0,q_movie_shutdown,func,(qmovie.c) close and free q_data
+dbc80,q_in_memory,data,char: file read in 32 KB blocks
+dbc88,q_subframe,data,char
+dbc8c,q_sound_chunks,data,int
+dbc90,q_audio_lag,data,int: sound chunks to skip (AUDIOLAG)
+dbc94,q_audio_sync,data,char (AUDIOLAG)
+dbc95,q_frame_ready,data,char
+dbc96,q_skip_frame,data,char
+dbca0,q_palette,data,unsigned char *: 0x300 palette of the movie
+dbca4,q_voice,data,int: voice stream
+dbca8,q_frame_ticks,data,int
+dbcac,q_lag,data,int: average frame lag in ticks
+dbcb0,q_wait_ticks,data,int
+fa218,q_block,data,unsigned char[0x8000]
+102318,q_cells,data,unsigned char *[]: screen address of every cell
+114f1c,q_dec_b,data,unsigned long
+114f20,q_palette_dirty,data,int
+114f24,q_ptr,data,unsigned char *: read position in q_block
+114f30,q_frames_shown,data,int
+114f34,q_frame_no,data,int
+114f38,q_chunk,data,"struct q_chunk {type, size}: current chunk"
+114f40,q_next,data,struct q_chunk: next chunk
+114f62,q_bottom,data,short
+114f64,q_top,data,short
+114f66,q_left,data,short
+114f68,q_pattern_count,data,unsigned short
+6aad0,close_handle,func,"(int fh); Ghidra name used twice (66fd0 is file_close)"
+6abb0,read_handle,func,"(int fh, void *buf, int n); Ghidra name used twice (66f00 is file_read)"
+6bc30,free,func,"CRT free; Ghidra name used twice (667d0)"
+61750,crit_error_handler,func,(system.c) int 24h handler: always fail
+61770,crit_handler_restore,func,(system.c)
+61790,crit_handler_install,func,(system.c)
+617d0,sound_shutdown,func,(system.c) AIL_shutdown at exit
+617e0,system_init,func,"(system.c) (argc, argv, env): ini, command line, int 24h, AIL"
+61820,game_quit,func,(system.c)
+61850,str_prefix_match,func,(system.c) case-insensitive prefix test
+61890,parse_hex,func,(system.c)
+618f0,date_string,func,(system.c) MM/DD/YY
+61930,time_string,func,(system.c) HH:MM:SS
+66d58,__GETDS,func,CRT: load DS in interrupt routines
+75dee,_dos_getvect,func,CRT
+7861a,localtime,func,CRT
+dbcc8,game_running,data,int: cleared by game_quit
+dbcd0,old_int24,data,void (__interrupt __far *)(): saved int 24h vector
+619b0,delay_ticks,func,(system.c) busy wait; gives up if the timer stops
+619f0,timer_tick,func,(system.c) AIL timer callback: +10 ms
+61a00,timer_shutdown,func,(system.c)
+61a30,timer_init,func,(system.c) 100 Hz AIL timer
+61aa0,cd_spin_up,func,(system.c) up to 4 findfirst on the CD
+61ae0,cd_find,func,(system.c) (preferred drive slot): asset path of the CD
+61bf0,cd_drive_get,func,(system.c)
+61c00,cd_drive_set,func,(system.c)
+61c10,cd_wait,func,"(system.c) (arg, ask): until the CD is there or ask() gives up"
+6e6c0,_dos_findfirst,func,CRT
+dbcd8,timer_handle,data,int: AIL timer
+dbcdc,timer_ticks,data,int: milliseconds
+dbce0,cd_drive,data,int
+114f6c,timer_deadline,data,int: set_timer
+62630,ini_save,func,(ini.c) write LEGEND.INI
+626d0,char_in_set,func,(ini.c)
+62700,ini_is_eol,func,(ini.c) NULL or a line end
+62720,ini_skip_field,func,(ini.c)
+62760,ini_copy_field,func,(ini.c)
+628a0,ini_delete,func,(ini.c) remove the line of a key
+62960,ini_set,func,"(ini.c) (at_end, line): replace the line of its key"
+62a70,ini_get_next,func,(ini.c) next occurrence of a key
+62b30,ini_rewind,func,(ini.c)
+62b90,ini_find_next,func,(ini.c)
+62c00,ini_free,func,(ini.c)
+6ac70,handle_length,func,"(files.c) filelength of a handle; Ghidra: filelength (name used twice, 7ccc7 is the CRT one)"
+6bbd0,realloc,func,CRT
+7865f,strupr,func,CRT
+115010,ini_text_pos,data,char *: ini_get_next position in ini_text
+115014,ini_cmd_pos,data,char *: ini_get_next position in cmdline_overrides
+115018,ini_found,data,char *: line found by the last ini_get
+62470,ini_local_inits,func,"(ini.c) not code: initialisers of the two local LEGEND.INI arrays, put in _TEXT by wcc386"
+62c30,set_graphics_mode_cases,func,"not code: jump table of set_graphics_mode (the next module starts with it)"
+63940,graphics_close,func,"(sprite.c) (int restore): close picture packs, text mode; missed by Ghidra"
+65260,sound_bank_close,func,missed by Ghidra
+65280,cd_check_drive,func,"missed by Ghidra; (slot): cd_find and the same drive"
+dc0c0,palette_black,data,int: palette faded to black
+dc0c4,palette_filter,data,unsigned char *(*)(pal, first, last): applied by set_palette_range
+dc0c8,box_face,data,int: draw_box_ex colours (set_box_colors)
+dc0cc,box_light,data,int
+dc0d0,box_depth,data,int
+dc0d4,box_shadow,data,int
+dc0d8,box_shade,data,int
+dd870,palette_fade_step,data,int: cleared by palette changes
+62f60,palette_init_grey,func,(gfx.c) grey ramp in palette_lut 0..0x2F
+63070,set_box_colors,func,(gfx.c)
+630a0,reset_box_colors,func,(gfx.c)
+630f0,draw_box_ex,func,(gfx.c) one bevel of a box
+63510,draw_box,func,(gfx.c) two bevels
+63880,graphics_startup,func,(sprite.c) MODE and CYCLE settings; missed by Ghidra
+638d0,graphics_shutdown,func,(sprite.c) (int restore); missed by Ghidra
+63c40,palette_fade_queue_set,func,"(sprite.c) (from, to, fn, slot); missed by Ghidra, not called"
+63c90,palette_set_defaults,func,"(sprite.c) grey ramp, colours 248, 254, 255; missed by Ghidra, not called"
+63e40,set_draw_origin_ctx,func,(sprite.c) (int ctx): origin of a text context; missed by Ghidra
+64000,sprite_draw_picture_into,func,"(sprite.c) (dst, id); missed by Ghidra, not called"
+64040,sprite_blit_into,func,(sprite.c) (dst, src); missed by Ghidra
+640f0,sprite_set_keep_packed,func,(sprite.c) returns the old value; missed by Ghidra
+64100,load_sprite_unpacked,func,"(sprite.c) missed by Ghidra, not called"
+64130,load_sprite_packed,func,"(sprite.c) missed by Ghidra, not called"
+64600,sprite_get_rect,func,"(sprite.c) (s, short[4] x y w h); missed by Ghidra, not called"
+69130,text_contexts_close,func,(int clear); missed by Ghidra
+78890,palette_fade_timer_start,func,palette cycling on the AIL timer; missed by Ghidra
+dc0dc,picture_file,data,int: file of the current picture pack
+dc0e4,draw_x,data,short: drawing origin
+dc0e6,draw_y,data,short
+dc0e8,draw_saved_x,data,short: push_draw_origin
+dc0ea,draw_saved_y,data,short
+dc0ec,sprite_keep_packed,data,int: load_sprite keeps compressed pixels
+117718,palette_shown,data,unsigned char[768]: palette last committed
+117a18,palette_fade_queue,data,"struct fade_slot[4], 0x10 bytes each (sprite.c)"
+11531c,picture_packs,data,"struct picture_pack[3] (sprite.c)"
+11534c,picture_pack,data,struct picture_pack *: current
+115350,picture_palette,data,"short first, count: palette part of the current picture"
+115354,picture_header,data,"struct picture_entry (sprite.c), 0x14 bytes"
+61c50,kbd_break_handler,func,(kbd.c) int 1Bh/23h handler: counts Ctrl-Break and Ctrl-C
+61c70,kbd_restore,func,(kbd.c) atexit: restore int 9 or int 1Bh/23h
+61cc0,kbd_init,func,"(kbd.c) own int 9 handler unless LEGEND.INI has NORMAL"
+61d40,key_pressed,func,(kbd.c) Ghidra: kbhit (the CRT kbhit is 78627)
+61d90,key_get,func,(kbd.c) Ghidra: getch; 0x100 + scan code for extended keys
+61e80,key_get_upper,func,"(kbd.c) key_get with a-z upper-cased; missed by Ghidra"
+61ea0,key_unget,func,(kbd.c) Ghidra: ungetch
+61ef0,key_flush,func,(kbd.c)
+61f40,key_shift_state,func,"(kbd.c) shift flag or BIOS int 16h/2 & 3; missed by Ghidra"
+61f80,kbd_isr,func,(kbd.c) int 9 handler: key states and the 16-key buffer
+622e0,kbd_hook,func,(kbd.c) install kbd_isr
+62330,kbd_unhook,func,(kbd.c)
+62370,key_last_scan,func,(kbd.c)
+62380,key_last_code,func,(kbd.c)
+62390,key_down,func,(kbd.c) (int scan): key is held
+623b0,kbuf_pending,func,(kbd.c)
+623d0,kbuf_get,func,(kbd.c) waits for a key; auto-repeat after 250 ms then every 31 ms
+78627,kbhit,func,CRT
+707df,int386,func,CRT; Ghidra: dos_int_call
+dbce4,key_ungot,data,short: key_unget
+dbce6,break_count,data,short: Ctrl-Break/Ctrl-C presses
+dbcea,old_int1b,data,far pointer (6 bytes)
+dbcf0,old_int23,data,far pointer (6 bytes)
+dbcf6,old_int9,data,"far pointer (6 bytes), 0 = kbd_isr not installed"
+dbcfc,key_scan,data,unsigned char: last scan code read by kbd_isr
+dbcfd,key_ext,data,char: E0/E1 prefix seen
+dbcfe,kbuf_head,data,short
+dbd00,kbuf_tail,data,short
+dbd02,key_last_scan_code,data,unsigned char
+dbd04,key_last,data,short: last key code
+dbd08,key_down_time,data,int: get_ticks of the first held key
+dbd0c,key_state,data,unsigned char[128]
+dbd8c,key_caps,data,char: Caps Lock
+dbd8d,key_num,data,char: Num Lock
+dbd8e,key_scroll,data,char: Scroll Lock
+dbd8f,key_shift,data,char
+dbd90,key_ctrl,data,char
+dbd91,key_alt,data,char
+dbd92,key_table,data,short[0x59]: key codes by scan code
+dbe94,key_table_shift,data,short[0x59]
+dbf46,key_table_ctrl,data,short[0x59]
+dbff8,key_table_alt,data,short[0x59]
+dc0ac,key_repeat_time,data,int
+dc0b0,key_repeat_scan,data,unsigned char
+114f70,kbuf,data,short[16]: key buffer
+6c0d0,set_draw_surface,func,(video.c) surface for get_pixel_addr; missed by Ghidra
+6c100,cursor_add,func,"(video.c) first free cursor slot (only slot 0 is searched); missed by Ghidra"
+6c130,cursor_hide,func,(video.c) (int i); missed by Ghidra
+6c160,cursor_show,func,"(video.c) (int i, surface *s); missed by Ghidra"
+6c170,cursor_set,func,"(video.c) (int i, surface *s): background save surface; missed by Ghidra"
+6c200,cursor_remove,func,(video.c) (int i); missed by Ghidra
+7cfe8,sub_07cfe8,func,Ghidra FUN_0007cfe8
+7cf80,sub_07cf80,func,Ghidra FUN_0007cf80
+6e910,sub_06e910,func,Ghidra FUN_0006e910
+dc304,draw_busy,data,short: drawing in progress (nesting count)
+dc6d5,transparent_color,data,unsigned char: skipped by blit modes 4 and 5
+dc6d6,cursor_shown,data,char[2]
+dc6d8,cursor_src,data,struct surface *[2]: cursor pictures
+dc6e0,cursor_save,data,struct surface[2]: screen under the cursors
+dc702,cursor_top,data,short[2]: rows of the cursor last drawn
+dc706,cursor_bottom,data,short[2]
+dc70c,video_bank,data,int: VESA bank
+dc710,unpack_surface,data,struct surface: decompress_surface output
+115980,row_bank,data,unsigned char[480]: video bank of a screen row
+115b60,row_offset,data,unsigned short[480]: offset of a screen row in its bank
+115f20,draw_surface,data,struct surface *: get_pixel_addr target
+115f24,dirty_bottom,data,short: last changed screen row
+115f26,dirty_top,data,short: first changed screen row (480 = none)
+115f28,clip_top,data,short
+115f2a,clip_bottom,data,short
+115f2c,clip_left,data,short
+115f2e,clip_right,data,short
+6bd00,memxor,func,"(p, c, n): xor n bytes with c; Ghidra FUN_0006bd00"
+6e230,get_pixel,func,(draw.c) (x, y) inside the clip rectangle or 0; missed by Ghidra
+dc724,line_x,data,short: current point (move_to)
+dc726,line_y,data,short
+dc728,draw_mode,data,"short: 0 copy, 1 and, 2 or, 3 xor, 0x7F replay undo; 0x80 = record undo"
+dc72c,draw_corner,data,short: corner of rounded rectangles
+dc730,draw_undo,data,unsigned char *: pixels saved in mode 0x80 (0x8C0 bytes)
+dc734,draw_undo_pos,data,short
+dc2fc,mouse_ready,data,short: init_mouse done
+dc2fe,mouse_on,data,"short: cursor drawn by the game (enable_drawing), 0 = only present_screen_cursor"
+dc300,cursor_hidden,data,short: cursor removed from the page
+dc306,mouse_track,data,short: mouse moves the cursor
+dc308,mouse_timer,data,int: AIL timer of mouse_cursor_timer (60 Hz)
+dc30c,mouse_timer_on,data,char
+dc310,cursor_bg,data,struct sprite: page under the cursor
+dc330,cursor_sprite,data,struct sprite: the cursor picture
+dc34e,cursor_hot_x,data,short: hot spot
+dc350,cursor_hot_y,data,short
+dc352,mcursor_w,data,short: 0 = no cursor
+dc354,mcursor_h,data,short
+dc544,button_map,data,signed char[8]: button numbers for int 33h/5
+1153f0,button_deadline,data,int: get_ticks limit of mouse_poll_button_press
+1153f4,mcursor_x,data,short: cursor position drawn
+1153f6,mcursor_y,data,short
+1153f8,hide_y1,data,short: area being drawn (draw_begin_rect) widened by the cursor size
+1153fa,hide_y2,data,short
+1153fc,hide_x1,data,"short: -1 = none"
+1153fe,hide_x2,data,short
+115400,mouse_y,data,short: position from the mouse driver callback
+115402,mouse_x,data,short
+69070,text_context_box,func,(tctx.c) (n, flags): draw_box around a context; missed by Ghidra
+691a0,text_context_restore,func,(tctx.c) like text_context_activate with sub_079e80; missed by Ghidra
+692b0,text_context_get_cursor,func,(tctx.c) (n, int *x, int *y); missed by Ghidra
+69360,text_context_mark,func,(tctx.c) (on): set the dirty flag of the current context; missed by Ghidra
+69380,text_context_take,func,(tctx.c) flush and clear the dirty flag; missed by Ghidra
+693c0,text_context_flush,func,(tctx.c) write the buffered text; missed by Ghidra
+69420,text_context_set_more,func,"(tctx.c) arm the - MORE - pause; missed by Ghidra"
+69460,text_context_no_more,func,(tctx.c); missed by Ghidra
+69480,text_context_set_margins,func,"(tctx.c) (left, right) in cursor widths, -1 = keep; missed by Ghidra"
+79a00,sub_079a00,func,Ghidra FUN_00079a00
+79a70,sub_079a70,func,Ghidra FUN_00079a70
+79b80,sub_079b80,func,"cdecl (n, x, y, w, h, 1, 0); Ghidra FUN_00079b80"
+79cc0,sub_079cc0,func,Ghidra FUN_00079cc0
+79e80,sub_079e80,func,missed by Ghidra
+79f40,sub_079f40,func,Ghidra FUN_00079f40
+7b420,sub_07b420,func,Ghidra FUN_0007b420
+dc54c,text_ctx_count,data,int: contexts in use (highest + 1)
+dc550,text_ctx_cur,data,"int: current context, -1 = none"
+115494,ctx_cur_x,data,int[10]: text cursor inside the context
+11546c,ctx_cur_y,data,int[10]
+1154bc,ctx_wrap,data,int[10]: right margin
+1154e4,ctx_buf,data,char[10][16]: buffered text
+115584,ctx_left,data,int[10]: left margin (absolute x)
+1155ac,ctx_y,data,int[10]: top
+1155d4,ctx_dirty,data,int[10]
+1155fc,ctx_bottom,data,int[10]
+115624,ctx_x,data,int[10]: left
+11564c,ctx_w,data,"int[10]: right edge, 0 = free slot"
+115674,ctx_bg,data,int[10]: text background
+11569c,ctx_font,data,int[10]
+1156c4,ctx_fg,data,int[10]: text colour
+1156ec,ctx_more,data,"int[10]: rows left before - MORE -, -1 = no pause"
+6aaa0,handle_file,func,(files.c) FILE * of a handle; missed by Ghidra
+6aab0,handle_flush,func,(files.c); missed by Ghidra
+6ab20,handle_set_buffer,func,"(files.c) (n, size): stream buffer from sub_06bb60, else 16 static bytes"
+6ac80,handle_putc,func,(files.c) (c, n)
+6ac90,handle_getc,func,(files.c)
+6aca0,handle_printf,func,"(files.c) (n, fmt, ...); missed by Ghidra"
+6acd0,handle_gets,func,"(files.c) (n, buf, size); missed by Ghidra"
+7c352,fopen,func,CRT
+7c3e8,fflush,func,CRT
+7c5a1,fgetc,func,CRT
+7c704,fread,func,CRT
+7c8ce,fputc,func,CRT
+7c972,fwrite,func,CRT
+7cb9b,fseek,func,CRT
+7cc97,ftell,func,CRT
+7ccc7,filelength,func,CRT
+7cd04,vfprintf,func,CRT
+7cd09,fgets,func,CRT
+dc55c,file_table,data,"FILE *[20] by DOS handle (files.c)"
+dc5ac,file_buf,data,char *[20]: stream buffers
+1157bc,file_small_buf,data,char[20][16]: fallback stream buffers
+6acf0,mem_shutdown,func,(mem.c) atexit: free the protected and the conventional block
+6ad10,mem_read_env,func,"(mem.c) LECPROTALLOC, LECREALALLOC, LECFAILADJ, LECTABLESIZE, LECMAXHANDLE"
+6af60,mem_init,func,(mem.c) take the memory; called by system_init
+6b2c0,mem_add_owner,func,"(mem.c) (purge fn, name) -> owner number"
+6b2f0,mem_set_purge,func,(mem.c)
+6b310,mem_set_owner,func,"(mem.c) (handle, owner) of a movable block; Ghidra FUN_0006b310 (was sub_06b310)"
+6b350,mem_owner,func,(mem.c) owner of a block
+6b370,ptr_set_owner,func,"(mem.c) (p, owner) of a plain block (was sub_06b370)"
+6b3c0,mem_insert_block,func,(mem.c)
+6b480,mem_remove_block,func,(mem.c)
+6b4d0,mem_purge,func,"(mem.c) (level, need): call the purge functions of the owners"
+6b5a0,mem_purge_until,func,(mem.c)
+6b5d0,mem_find_space,func,"(mem.c) (size, kind): 0 plain from the top, 1 movable above 1 MB, 2 conventional"
+6b780,mem_find_block,func,(mem.c)
+6b7c0,mem_compact,func,(mem.c) move unlocked movable blocks together
+6b930,mem_free_slot,func,(mem.c) free slot of mem_handles
+6b9d0,mem_size,func,(mem.c); missed by Ghidra
+6ba00,mem_shrink,func,(mem.c); missed by Ghidra
+6bac0,mem_lock,func,(mem.c) (was sub_06bac0)
+6bb10,mem_unlock,func,(mem.c) (was sub_06bb10)
+6bb60,low_alloc,func,(mem.c) conventional memory (was sub_06bb60)
+6bba0,ptr_size,func,(mem.c); missed by Ghidra
+6bc60,mem_largest_free,func,(mem.c)
+6bcb0,mem_total_free,func,(mem.c) (min gap)
+6bd20,memxor2,func,"(mem.c) (d, s, n); missed by Ghidra"
+6bd40,copy_skip,func,"(mem.c) (d, s, n, key): copy but bytes equal to key; missed by Ghidra"
+75cd0,dos_alloc,func,"DPMI 0100h: (size, unsigned short *sel) -> linear address"
+75d20,dos_free,func,DPMI 0101h
+75d60,dos_avail,func,DPMI: largest conventional block
+75da0,dpmi_avail,func,DPMI: free extended memory
+7cd6c,_nfree,func,CRT
+7ce99,_nmalloc,func,CRT
+7cdca,getenv,func,CRT
+7ce78,sscanf,func,CRT
+dc67c,prot_max_alloc,data,unsigned (LECPROTALLOC)
+dc680,prot_min_leave,data,unsigned
+dc684,real_max_alloc,data,unsigned (LECREALALLOC)
+dc688,real_min_leave,data,unsigned
+dc68c,failed_adjust,data,unsigned (LECFAILADJ)
+dc690,master_table_size,data,unsigned (LECTABLESIZE): block records
+dc694,max_handles,data,unsigned (LECMAXHANDLE)
+dc698,mem_no_compact,data,int: set by realloc
+dc69c,prot_size,data,unsigned
+dc6a0,prot_base,data,void *: _nmalloc'ed protected memory
+dc6a4,real_size,data,unsigned
+dc6a8,real_base,data,unsigned: conventional memory
+dc6ac,real_selector,data,unsigned short
+dc6b0,mem_blocks,data,"struct mblock * (mem.c): sorted block records, 0x10 bytes"
+dc6b4,mem_nblocks,data,int
+dc6b8,mem_handles,data,unsigned *: addresses of movable blocks
+dc6bc,mem_owner_count,data,int (0x16 at start)
+dc5fc,mem_owner_names,data,char *[32]
+115900,mem_purge_fn,data,int (*[32])(level, need)
+78911,remove,func,CRT thunk to unlink (85a40)
+653b0,shutdown_sound,func,(sound.c) close the sound bank and voice buffers; shutdown_audio falls into it; missed by Ghidra
+65710,music_sequence_size,func,(sound.c) size of a sequence of the music bank or 0; missed by Ghidra
+dc28c,mdi_driver,data,(sound.c) AIL MDI driver handle
+dc290,dig_driver,data,(sound.c) AIL DIG driver handle
+65a90,music_set_playing_volume,func,(sound.c) volume of a playing sequence at once; missed by Ghidra
+65b20,music_preload,func,(sound.c) load a sequence into a slot; missed by Ghidra
+65b40,music_preload_list,func,(sound.c) music_preload of a list; missed by Ghidra
+65b80,music_select,func,(sound.c) the sequence music_start plays; missed by Ghidra
+dc10c,music_current,data,(sound.c) short: sequence music_start plays
+dc124,voice_buf_size,data,(sound.c) unsigned: size of a voice buffer (VBUFSIZE)
+dc128,voice_remaining,data,(sound.c) unsigned: bytes of the playing voice still to read
+dc294,voice_streams,data,(sound.c) {int sample; unsigned short decoder}[4]: ADPCM decoders of playing voices
+66290,sfx_lock,func,(sound.c) load an effect and keep it from being purged; missed by Ghidra
+662d0,sfx_unlock,func,(sound.c) let a locked effect be purged first; missed by Ghidra
+664a0,sfx_set_volume,func,(sound.c) volume of a playing effect; missed by Ghidra
+66510,sfx_fade,func,(sound.c) fade a playing effect to a volume in steps of delay_ticks; missed by Ghidra
+66630,sfx_set_params,func,(sound.c) playback rate, volume and pan of a playing effect; missed by Ghidra
+667b0,ail_mem_alloc,func,(sound.c) memory for AIL from conventional memory (owner 0x10)
+667d0,ail_mem_free,func,(sound.c) tail jump to free; Ghidra: free (name used twice)
+667e0,ail_mem_alloc_lock,func,"(sound.c) cdecl: AIL's allocator, then the block locked (DPMI 0600h)"
+66810,ail_mem_free_lock,func,(sound.c) cdecl: unlock (DPMI 0601h) and AIL's free
+66840,ail_alloc_real,func,"(sound.c) cdecl: conventional memory of N paragraphs: pointer and real-mode segment:0"
+66880,ail_free_real,func,(sound.c) cdecl: free of ail_alloc_real
+66890,dpmi_lock_region,func,(sound.c) cdecl: DPMI 0600h lock linear region between two addresses
+66900,dpmi_unlock_region,func,(sound.c) cdecl: DPMI 0601h unlock linear region
+66970,ail_vmm_lock,func,(sound.c) cdecl: dpmi_lock_region(p; p + size)
+66990,ail_vmm_unlock,func,(sound.c) cdecl: dpmi_unlock_region(p; p + size)
+669b0,ail_file_read,func,(sound.c) cdecl: a whole file into a buffer (or AIL's allocator)
+66a30,ail_file_size,func,(sound.c) cdecl: size of a file or -1
+dc0f0,ail_alloc_fn,data,(sound.c) void *(*)(unsigned): AIL's memory allocator
+dc0f4,ail_free_fn,data,(sound.c) void (*)(void *): AIL's memory free
+dc0f8,mdi_driver_type,data,(sound.c) AIL_MDI_driver_type of the music driver
+79645,dos_access,func,"(not in C) int 21h 4300h: 0 if a file exists (and is writable when asked), else an error"
+66ea0,file_length,func,(files2.c) tail jump to handle_length; missed by Ghidra
+66ed0,file_read_word,func,(files2.c) a 16-bit value or -1
+66f10,file_read_items,func,(files2.c) fread: items read; missed by Ghidra
+66f30,file_gets,func,(files2.c) a line up to n characters; 0 at the end of the file; missed by Ghidra
+66f70,file_putc,func,(files2.c) tail jump to handle_putc; missed by Ghidra
+66f80,file_write_word,func,(files2.c) write a 16-bit value; missed by Ghidra
+66fa0,file_write,func,(files2.c) tail jump to write_handle; missed by Ghidra
+66fb0,file_write_items,func,(files2.c) fwrite: items written; missed by Ghidra
+66dd0,game_path_join,func,"(files2.c) game_paths[n] + \\ + name in a static buffer"
+dc2c8,asset_base,data,(files2.c) char *: base name of the numbered asset files; 0 = none
+dc2cc,game_paths,data,(files2.c) char *[6]: directories set by set_game_path
+dc2e4,asset_ext,data,(files2.c) char *[]: extension of each asset kind
+115368,path_buf,data,(files2.c) char[]: result of game_path_join
+1153c8,asset_path_buf,data,(files2.c) char[]: result of build_asset_path
+6e406,ltoa,func,CRT ltoa (module ltoa 0x6E398; Ghidra FUN_0006e406) - called by fix_to_str
+6e430,picture_cache_free_entry,func,(piccache.c) free the sprite and saved palette of a cache entry
+6e460,picture_cache_purge,func,(piccache.c) purge hook of the cache owner: frees entries not newer than the one holding a block
+6e690,picture_cache_flush,func,(piccache.c) free every cache entry; missed by Ghidra
+115f30,picture_cache,data,(piccache.c) struct picture_cache_entry[128]
+dc738,picture_cache_owner,data,(piccache.c) int: memory owner of the cache; 0 = not initialised
+67760,cursor_cache_load,func,(mousecur.c) load a cursor sprite sequence into the cache of 16; missed by Ghidra
+67820,cursor_cache_free,func,(mousecur.c) free a cached cursor; missed by Ghidra
+67860,cursor_cache_get,func,(mousecur.c) make a cached (or newly loaded) cursor current; missed by Ghidra
+678b0,set_cursor_sprite,func,(mousecur.c) cursor from a sprite sequence with a hot spot; missed by Ghidra
+67960,set_mouse_track,func,(mousecur.c) whether the mouse moves the cursor; missed by Ghidra
+dc358,cursor_image_arrow,data,(mousecur.c) unsigned *: handle of the arrow cursor pixels
+dc35c,cursor_image3,data,(mousecur.c) unsigned *: cursor shape 3
+dc360,cursor_image4,data,(mousecur.c) unsigned *: cursor shape 4
+dc364,cursor_cache,data,(mousecur.c) struct sprite[16]: loaded cursor sequences
+7c054,close,func,CRT close (int 21h 3Eh)
+6a450,text_msgbox,func,"(tctxbox.c) cdecl (fmt, ...): message box; waits for a key or a mouse button and returns the key"
+6a4e0,text_box_open,func,"(tctxbox.c) cdecl (x, y, fmt, ...): a framed text context sized to the text (x/y < 0 = centred); returns the context"
+6a710,text_box_close,func,(tctxbox.c) close the box of text_box_open and restore the screen under it
+6a7a9,dos_close,func,(tctxbox.c) tail jump to close
+dc554,text_box_depth,data,(tctxbox.c) int: open text boxes (0 or 1)
+dc558,text_box_cursor,data,(tctxbox.c) int: text cursor state before the first box
+115714,text_box_ctx,data,(tctxbox.c) int[1]: text context of the open box
+115718,text_box_bg,data,(tctxbox.c) struct sprite[1]: screen under the open box
+28410,race_count,func,(race.c) 29; missed by Ghidra
+28700,race_strength,func,(race.c) ships of a side's fleets plus the population of its colonies; missed by Ghidra
+2c200,fleet_strength,func,"(fleets) ships of a fleet weighted by its race; missed by Ghidra"
+28040,digsite_rate_max,func,(digsite.c) 20; missed by Ghidra
+b35c8,digsite_ticks,data,(digsite.c) int: get_ticks of the last digsite_advance
+b4852,orbit_planet,data,short: planet being orbited (digsite_collect)
+295d0,object_of_kind,func,"(objects) the object of a resource kind (char)"
+2b5c0,planet_get_min_y,func,(planet.c) the least y of the planets
+2b5d0,planet_get_max_z,func,(planet.c) the greatest z of the planets
+2b890,planet_richest_side,func,"(planet.c) side (+9) of the most populous colony of a system; missed by Ghidra"
+c0b40,planet_max_x,data,(planet.c) int
+c0b44,planet_min_y,data,(planet.c) int
+c0b48,planet_max_z,data,(planet.c) int
+c0b4c,planet_remap,data,"(planet.c) {short from, to}[7]"
+e5830,planet_name_buf,data,(planet.c) char[]: result of planet_format_name
+28af0,save_chunk_table,func,"data in the code object: {name, pointer, size} records of the save file chunks (SC3STR.DAT ...), up to 0x28F10; marked as a chunk start so C before it can be replaced"
+28f10,quests_all_done,func,"(sysmisc.c) all 9 quest records have state 1"
+28fa0,orbit_planet_mark,func,(sysmisc.c) flag 0x4000 on the orbited planet
+28fc0,quest_any_planet_marked,func,(sysmisc.c) some quest planet has flag 0x4000
+28ff0,quest_all_planets_marked,func,(sysmisc.c) every quest planet has flag 0x4000; missed by Ghidra
+29060,colonies_side5_all_flagged,func,(sysmisc.c) every colony of race 5 has flag 1
+290a0,colony_join_side5,func,"(sysmisc.c) a colony of race 5 joins: pay its cost, flag it, move race-5 fleets of the current system to side 0, cost +5000"
+b4950,quest_table,data,"(sysmisc.c) {short planet; char state}[9]"
+b496c,race_met,data,(sysmisc.c) short[29]: 1 = met
+b48c4,join_cost,data,(sysmisc.c) int
+b4850,current_system,data,short: system of the game view
+28afc,golb_table,func,"data in the code object: {void *p; short size}[159], the fields of the GOLB save chunk"
+e5818,clock_speed,data,(clock.c) int: game time units per tick (400)
+e581c,clock_ticks,data,(clock.c) int: get_ticks at the last advance
+e5828,clock_paused,data,(clock.c) char
+b49a8,clock_frac,data,(clock.c) int: fraction of game time (8 bits)
+29320,object_set_value,func,(objects.c) field +2 of an object; missed by Ghidra
+293b0,object_kind_of_res,func,(objects.c) object of a resource kind or -1
+294f0,res_of_object,func,(objects.c) resource kind of an object or -1
+296b0,res_object_available,func,(objects.c) the object of a resource kind is unowned and has flag 0x20
+297d0,res_dispatch,func,(objects.c) per resource kind handler with one byte argument
+29950,res_handler,func,(objects.c) per resource kind handler (the jump table points at the handlers)
+29980,res_value,func,(objects.c) value of the object of a resource kind
+299a0,object_value,func,(objects.c) field +2 of an object or 0
+299d0,research_points_inc,func,(objects.c) research points + 1; missed by Ghidra
+b535a,resource_pool,data,(objects.c) int
+b50f6,research_points,data,(objects.c) int
+b5338,ru_amount,data,(objects.c) int: resource units
+4aff0,sub_04aff0,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+4b8f0,sub_04b8f0,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+4bd10,sub_04bd10,func,"missed by Ghidra (merged into 4bd00; return 1000)"
+4c7a0,sub_04c7a0,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+4cac0,sub_04cac0,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+4d790,sub_04d790,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+4dbc0,sub_04dbc0,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+4e750,sub_04e750,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+4ea60,sub_04ea60,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+4ee80,sub_04ee80,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+4f5d0,sub_04f5d0,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+4fd50,sub_04fd50,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+50110,sub_050110,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+50540,sub_050540,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+51c20,sub_051c20,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+52550,sub_052550,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+52ca0,sub_052ca0,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+53230,sub_053230,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+53640,sub_053640,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+53980,sub_053980,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+53df0,sub_053df0,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+54780,sub_054780,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+54c70,sub_054c70,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+55120,sub_055120,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+55770,sub_055770,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+55d70,sub_055d70,func,"missed by Ghidra (merged into 29950; target of res_handler)"
+2bdf0,fleet_clear,func,"frees the ships, zeroes the record (fleet.c)"
+2c240,fleet_count_at_system,func,"missed by Ghidra: fleets of a side in a system (fleet.c)"
+2c330,fleet_find_next_docked,func,"missed by Ghidra: fleet_find_next_by_planet without orbiting fleets (fleet.c)"
+c0eb4,fleet_max,data,int: size of fleet_array
+c0ebc,fleet_hook_a,data,char (*)(int fleet): may veto fleet_enter_system
+c0ec0,fleet_hook_b,data,void (*)(int fleet; short system): after fleet_enter_system
+c0ec4,fleet_hook_c,data,int (*)(int a; int b): fleets meet
+c0ec8,fleet_hook_d,data,int (*)(int fleet; short planet): fleet arrives at a planet
+c0ecc,fleet_init_table,data,47 x 7 bytes: planet; race; ship count
+c1015,encounter_flag,data,char
+c1018,encounter_fleet,data,int: -1 none
+2d380,fleet_set_ships_race,func,"missed by Ghidra: sets the race of every ship of a fleet (ship.c)"
+c101c,ship_pool_size,data,int: entries of ship_pool (4000)
+c1020,ship_pool,data,struct ship *: the pool of 8-byte ship records
+2d6d0,colony_set_hook,func,"sets colony_hook (colony.c)"
+c1024,build_table,data,"12 x 10 bytes: max level, base cost, cost per level, default priority"
+c109c,colony_hook,data,int (*)(struct colony *): may veto a new ship
+c10a0,colony_count,data,int
+c10a8,colony_time,data,int: world_time of the last production_advance
+c10ac,colony_schedule,data,signed char [4][12]: order of the actions in each of 4 phases
+c10dc,colony_init_table,data,26 x 10 bytes: planet; race; pop; a; b
+e5850,colony_dt,data,int: elapsed time scaled to 100 per 1500 ticks
+e5854,colony_phase,data,int: 0..3
+e5870,tooltip_time,data,int: get_ticks() when the tooltip may show (-1 none)
+e5e42,tooltip_shown,data,short: the item whose tooltip timer runs
+c15fc,menu_music_tracks,data,short [4]
+c1604,battle_music_tracks,data,short [2]
+c2874,link_kind,data,char: kind of the remote link (3 = network)
+c2876,link_active,data,short
+2ea30,melee_end,func,"ends a battle: link abort, objects, sprite sets, starfield (melee.c)"
+c1202,melee_paused,data,char: the battle was interrupted (redraw on resume)
+c1203,melee_lockstep_off,data,char
+c1204,melee_abort,data,char
+c1205,dat_0c1205,data,char
+c1208,melee_quit,data,char
+c120a,melee_state,data,unsigned short: 0 none; 1 starting; 2 running
+c120c,melee_count_a,data,unsigned short
+c120e,melee_count_b,data,unsigned short
+c1212,melee_scale,data,unsigned short: sprite scale in percent
+c1284,melee_device,data,short [2]: device of each player (-1 none)
+c1288,melee_player,data,"2 x 0x38 bytes: +0 active, +8 ..."
+c12f8,melee_fleet,data,struct fleet * [2]
+c1300,melee_sprite_sets,data,unsigned char [12]
+c130c,melee_sfx_list,data,short [5]
+c1318,melee_frame,data,int
+c1982,dat_0c1982,data,char
+c1984,dat_0c1984,data,int
+e5e50,melee_rosters,data,"char * [2][25]"
+c2824,player_input,data,"2 x 5 bytes: button state function; device kind (1-3 human, 4 remote, 5-7 computer)"
+c15fa,player_category,data,unsigned char [2]: 0 human; 1 computer; 2 remote
+2fd00,menubar_rows,func,"not code: initialiser of the local array of button rows of melee_menubar_setup, put in _TEXT by wcc386"
+c285c,joy_cal,data,"short [2][4]: joystick calibration min x, min y, max x, max y"
+c15ec,joy_present,data,char [2]
+c13a0,joy_prompts,data,"char * [3]: Push stick to upper left corner, lower right, Joystick calibrated"
+c13ec,key_names,data,char * []: names of the scan codes
+c1608,reserved_keys,data,short [7]: keys that cannot be bound
+c1618,key_action_names,data,"char * [5]: Rotate Left, Rotate Right, Thrust, Fire, Special"
+c2830,player_keys,data,"int [2][5]: rotate left, rotate right, thrust, fire, special"
+c2d60,modem_mode,data,int: 1 = dial
+c2d64,modem_number,data,char []
+c15f0,melee_menu_hidden,data,char: skip drawing the HyperMelee menu
+c15f7,dat_0c15f7,data,unsigned char: device kind of player 2 in the story game
+c1694,melee_score,data,unsigned short [2]
+418f0,fix_to_str,func,"missed by Ghidra: 16.16 fixed point to text with n decimals, 4 rotating buffers (vecmath.c)"
+c2620,tan_table,data,int [129]: tangent of the 256-step angle in 16.16
+c2820,fixstr_index,data,short: next buffer of fix_to_str
+f835c,fixstr_buf,data,char [4][64]
+41a10,pit_read_us,func,PIT channel 0 counter read; scaled by 1000/182 (input.c)
+41a60,joy_read,func,"reads joystick j through port 0x201 timing with the PIT; returns ~buttons (input.c)"
+41c00,joy_buttons,func,(input.c)
+41c20,joy1_button_state,func,(input.c)
+41cc0,joy2_button_state,func,(input.c)
+41e20,mouse_button_state,func,(input.c)
+c2858,joy_dead,data,"unsigned short [2]: dead zone x, y"
+c286c,joy_last_x,data,unsigned short [2]
+c2870,joy_last_y,data,unsigned short [2]
+e5e44,mouse_rel_y,data,char: thrust by relative mouse motion
+e5e45,mouse_rel_x,data,char: turn by relative mouse motion
+f8460,mouse_right,data,short
+f8462,mouse_left,data,short
+f84da,dat_0f84da,data,short
+f84dc,melee_keys,data,short: the last buttons of player 1
+41ff0,net_nop,func,empty function (net.c)
+c2d54,net_pending,data,char
+c2d58,serial_port,data,int
+c29c0,pkt_quit,data,"64-byte IPX packet ""SC3QUIT"""
+c2b00,pkt_rand,data,"64-byte IPX packet ""SC3RAND"": +0x0C the random seed"
+c2b40,pkt_plyr,data,"64-byte IPX packet ""SC3PLYR"": +0x0C the device kind"
+c2b80,pkt_ropn,data,"64-byte IPX packet ""SC3ROPN"""
+c2bc0,pkt_sync,data,"64-byte IPX packet ""SC3SYNC"""
+c162c,melee_names,data,"char [2][50]: names of the two sides (swapped with the players)"
+e5860,rng_seed,data,int
+43100,melee_kill_both,func,"damages both players' ships by 42 (netmsg.c)"
+c2900,pkt_ship,data,"64-byte IPX packet ""SC3SHIP"": +0x0C a short message"
+c2940,pkt_wait,data,"64-byte IPX packet ""SC3WAIT"""
+c2980,pkt_ret,data,"64-byte IPX packet ""SC3RET"""
+c2a80,pkt_flet,data,"64-byte IPX packet ""SC3FLET"": +0x0C 0x34 bytes of fleet counts"
+c2ac0,pkt_ordr,data,"64-byte IPX packet ""SC3ORDR"": +0x0C 0x32 bytes of fleet order"
+f8470,net_fleet_counts,data,short [28]
+f84a8,net_fleet_list,data,short [25]
+43d80,ipx_get_interval_marker,func,"IPX function 8 (ipx.c)"
+f9580,ipx_entry_off,data,unsigned short: IPX entry point (INT 2Fh AX=7A00h ES:DI)
+f9582,ipx_entry_seg,data,unsigned short
+f9584,ipx_buf_total,data,int
+f9578,ipx_buf_block,data,char *: one low-memory block for the receive buffers
+c2d30,ipx_bufs,data,"6 x 6 bytes: char **slot, unsigned short size"
+75c20,dpmi_real_int,func,DPMI 0300h: simulate a real-mode interrupt
+75c80,dpmi_real_call,func,DPMI 0301h: call a real-mode far procedure
+43dd0,sub_043dd0,func,"empty IPX event service routine, called from the real-mode callback sub_044a90"
+f9560,ipx_rx_hdr,data,char *: 8 received IPX headers of 0x1E bytes (low memory)
+f9564,ipx_tx_data,data,char *: the data of the packet to send, 0x222 bytes (low memory)
+f9568,ipx_rx_data,data,char *: 8 received packets of 0x222 bytes (low memory)
+f956c,ipx_tx_hdr,data,char *: the IPX header of the packet to send (low memory)
+f9570,ipx_tx_ecb,data,struct ecb *: the ECB of the packet to send (low memory)
+f9574,ipx_rx_ecb,data,struct ecb *: 8 listening ECBs (low memory)
+f957c,ipx_far,data,struct farptr: scratch real-mode address
+c2d26,ipx_socket,data,unsigned short: the open IPX socket; 0 = none
+c2d28,ipx_error_count,data,int: failed IPX listen calls
+c2d2c,ipx_last_error,data,unsigned short: completion code of the last failed listen
+f9520,ipx_tx_pkt,data,struct packet: the last packet sent, resent until acknowledged
+f959a,ipx_peer,data,char[0x12]: IPX address of the other side (network 4, node 6, immediate 6, socket 2)
+c2c54,ipx_ack_pkt,data,"struct packet: ""SC3ACK"" with the sequence number awaited"
+c2c14,ipx_ack_reply,data,"struct packet: ""SC3ACK"" sent for a received packet"
+c2c94,ipx_init_pkt,data,"struct packet: ""SC3INIT"""
+f8520,ipx_queue,data,struct packet[64]: received packets
+c2c04,ipx_q_head,data,unsigned short
+c2c06,ipx_q_tail,data,unsigned short
+c2c08,ipx_tx_seq,data,unsigned: sequence number of the next packet sent
+c2c0c,ipx_rx_seq,data,unsigned: sequence number of the next packet expected
+c2c10,ipx_acked,data,unsigned short: the last packet sent was acknowledged
+c2cd4,ipx_mast_pkt,data,"struct packet: ""SC3MAST"", the answer of the master to SC3INIT"
+c2d14,ipx_bcast,data,char[0x12]: IPX broadcast address
+f9588,ipx_local,data,char[0x12]: own IPX address (network 4, node 6, immediate 6, socket 2)
+44a90,sub_044a90,func,missed by Ghidra: real-mode callback (asm, ends with iretd) that calls sub_043dd0
+f9e74,serial_ports,data,struct serial[4]: COM1-COM4 (0x4B bytes each)
+f9670,serial_rx_bufs,data,char[0x400]: receive ring buffer
+f9a70,serial_tx_bufs,data,char[0x400]: send ring buffer
+45970,sub_045970,func,"missed by Ghidra: drops DTR for 500 ticks (hangs up the modem)"
+45ae0,serial_write_str,func,missed by Ghidra: sends a string
+45ce0,sub_045ce0,func,missed by Ghidra: 1 if nothing is left to send
+45d40,sub_045d40,func,missed by Ghidra: number of received bytes
+45e60,sub_045e60,func,missed by Ghidra: CTS (modem status bit 4)
+45e90,sub_045e90,func,missed by Ghidra: modem status register
+c2d5c,serial_baud,data,int: speed of the serial port
+c2d84,modem_results,data,char *[9]: text of the numeric result codes of the modem
+c16b6,melee_classes,data,struct ship_class[]: 0x16 bytes per ship class (+0 available, +2 cost)
+c1218,melee_ship_defs,data,struct melee_ship *[]: the template of each ship class
+f95b0,melee_ships,data,struct melee_ship[2]: the current ship of each side (0x5A bytes)
+456b0,serial_tables,func,"not code: static tables of serial.c (-zc): port bases, vectors, IRQ bits, line control; the module starts here"
+fa090,star_sprite,data,struct sprite: the star frames of the battle background
+fa018,star_x,data,short[60]
+f9fa0,star_y,data,short[60]
+c2220,sin_table,data,int[256]: sine (16.16) of the 256 angles; cosine = sin_table[(a + 0x40) & 0xFF]
+c2da8,explosion_sprites,data,unsigned char[5]: sprite sets of the explosion pieces
+4a420,sub_04a420,func,"not code: the initialiser of the local colors[5] of sub_04a5e0 (chmmr.c), the module starts here"
+c2e66,tractor_offsets,data,"short[5]: distances of the pieces of the Chmmr tractor beam"
+15ba0,sub_015ba0,func,set the replay event source; missed by Ghidra (uievent.c)
+15ce0,sub_015ce0,func,post an event a second from now; missed by Ghidra (uievent.c)
+153d0,sub_0153d0,func,grey a screen rectangle; missed by Ghidra (uishade2.c)
+12ff0,sub_012ff0,func,close the movie and the text database; missed by Ghidra (mainpath.c)
+13080,gw_fwrite,func,fwrite through a DOS handle; missed by Ghidra (gwfile.c)
+133e0,text_db_close,func,close the text database file and free its buffers; missed by Ghidra
+13a90,msg_voice_table,func,"data in the code object: the initial value of the {message, sound} table of show_message_by_id, at the start of its module; marked as a chunk start so the module can be replaced (msgshow.c)"
+252b6,widget1_ptr,func,"&ui_menu2_bar[n] without its push edx (no caller found); missed by Ghidra (widget1.c)"
+25c56,widget2_ptr,func,"&dat_0e47b0[n] without its push edx (no caller found); missed by Ghidra"
+26370,widget3_ptr,func,"&dat_0e5400[n] (no caller found), followed by tails of the slider functions; missed by Ghidra"
+26f60,sub_026f60,func,"tails shared by the bar functions (bar_set_value ...), after widget4_remove_last; missed by Ghidra"
+26fd0,widget4_set_flags,func,"missed by Ghidra (widget4.c)"
+2760e,widget5_ptr,func,"&dat_0e2820[n] without its push edx (no caller found); missed by Ghidra"
+27620,widget5_get_value,func,"dat_0e2820[n] +0x10 (no caller found); missed by Ghidra"
+27640,widget5_set_flags,func,"missed by Ghidra (widget5.c)"
+27ab0,widget6_add_n,func,"missed by Ghidra (widget6.c)"
+27c28,widget6_ptr,func,"&dat_0e56f8[n] (no caller found); missed by Ghidra (widget6.c)"
+27c40,widget6_set_flags,func,"missed by Ghidra (widget6.c)"
+23900,gui_groups_remove_n,func,"gui_groups_remove_all falls through into it; missed by Ghidra"
+242a0,widget1_get_frame_group,func,"falls through into widget1_get_frame; missed by Ghidra"
+238a0,widget6_remove_all,func,"falls through into widget6_remove_n; missed by Ghidra (guigrp.c)"
+24310,widget1_test_flags_group,func,"missed by Ghidra (wset1.c)"
+24360,widget1_set_tip,func,"widget1_set_tip_group falls through into it; missed by Ghidra (wset1.c)"
+243a0,widget1_set_picture,func,"widget1_set_picture_group falls through into it; missed by Ghidra (wset1.c)"
+24410,widget1_ptr_group,func,"falls through into widget1_ptr_checked; missed by Ghidra"
+24430,widget1_ptr_checked,func,"jumps into the tail at 0x252B6 (widget1_ptr); missed by Ghidra"
+6e6dd,_dos_findnext,func,CRT (Ghidra: _dos_close)
+17f60,sub_017f60,func,"save the game into a memory block; module start after zero padding, missed by Ghidra"
+affb8,save_dir,data,"char *: the prefix of save file names (set_save_dir)"
+affbc,ui_dialog_title_save,data,"struct sprite: the screen under the dialog title"
+affdc,ui_dialog_screen_save,data,"struct sprite: the whole screen under a list dialog"
+afffc,ui_list_sel_y,data,"int: y of the highlighted row of ui_select_from_list"
+b0000,save_dir_name,data,"char *: the save file prefix of the game"
+b0004,save_header,data,"char *: the 0x50-byte header (name) of the save being written or read"
+b0008,save_mem_block,data,"void **: the memory block a game is saved into (sub_017f60), or 0"
+b000c,save_mem_pos,data,"unsigned: the write/read position in save_mem_block"
+b0010,save_file,data,"int: the handle of the save file being written or read, or 0"
+24570,widget2_ptr_checked,func,"&dat_0e47b0[n] by index (Ghidra: widget2_ptr; the unchecked tail at 0x25C56 is widget2_ptr)"
+182f0,colony_view_handle_event_cases,func,"the jump table of colony_view_handle_event at the start of its module (colview.c)"
+b0014,colony_view_dirty,data,"char: the colony view needs a full redraw"
+b0018,colony_view_colony,data,"struct colony *: the colony of the orbited planet"
+b001c,colony_icon_sprites,data,"struct sprite[12]: the facility icons of the colony view"
+b0184,colony_number_saves,data,"struct sprite[7]: the screen under the numbers of the seven sliders"
+b0258,colony_facilities,data,"struct facility[12]: the facility pictures of the colony's race kind"
+b03c0,colony_slider_actions,data,"unsigned char[7]: the colony action of each slider"
+b03c8,colony_build_none_pics,data,"unsigned[4]: the picture of 'nothing being built' by race kind"
+b03d8,colony_store_none_pics,data,"unsigned[4]: the picture of 'nothing stored' by race kind"
+b03e8,facilities_kind0,data,"struct facility[12]"
+b0550,facilities_kind1,data,"struct facility[12]"
+b06b8,facilities_kind2,data,"struct facility[12]"
+b0820,facilities_kind3,data,"struct facility[12]"
+b0988,colony_count_objects,data,"signed char[3]: the objects whose counts the colony view shows"
+b098c,colony_facility_sliders,data,"int[12]: the slider of each facility"
+17f90,sub_017f90,func,"free the memory block of a saved game; missed by Ghidra (savegame.c)"
+19200,orbit_code_static,func,"data in the code object: an int at the start of the orbit module (0 in the file; read by orbit_redraw_overlay as the planet of the suitability panel); marked as a chunk start so colview2.c ends before it"
+b0d94,orbit_selected,data,"short: the selected cargo/crew slot of the orbit view, -1 = none"
+b0da0,orbit_blink_slot,data,"int: the crew slot being highlighted in turn, -1 = none"
+b0da8,orbit_blink_time,data,"int: ticks of the last highlight step"
+b0dac,orbit_drag_callback,data,"function pointer set by sub_019420"
+b0db0,orbit_drag_arg,data,"int: its argument, -1 = none"
+e152e,orbit_crew_items,data,"short[17]: the crew objects shown in the slots 0x11..0x21, -1 = empty"
+b0d88,orbit_dig_tip,data,"char *: \"Dig\""
+b0d8c,orbit_colony_tip,data,"char *: \"Colony\""
+b0d90,orbit_cargo_scroll,data,"short: the first cargo object shown"
+b0d92,orbit_cargo_max,data,"short: the cargo scroll range"
+b0da4,orbit_text_ctx,data,"int: the text context of the orbit view, -1 = none"
+e1380,orbit_slot_fleet,data,"int[2][17]: the fleet of each ship slot"
+e1408,orbit_slot_ship,data,"struct ship *[2][17]: the ship of each ship slot"
+e1490,orbit_cargo_items,data,"short[14]: the cargo objects shown, -1 = empty"
+e14c0,orbit_slot_object,data,"short[2][17]: the object of each ship slot, -1 = empty"
+e1508,orbit_top_items,data,"short[3]: the three objects of the top row"
+e1510,orbit_panel_save,data,"struct sprite: the screen under the lower panel"
+b0d9c,orbit_dialog,data,"int: the transfer dialog open over the orbit view (1 RU, 3 crew, 7 upgrades ...)"
+b0d80,orbit_hook_a,data,"int: set by sub_01e660"
+b0d84,orbit_hook_b,data,"int: set by sub_01e670"
+b0d96,orbit_marker_x,data,"short: x of the marker under the mouse on the planet surface, 0 = none"
+b0d98,orbit_marker_y,data,"short: its y"
+b2f08,orbit_suit_point,data,"struct point: the surface point whose suitability bars are shown"
+b0d6c,plasma_step,data,"int: the random amplitude of the current subdivision level"
+b0d70,plasma_levels,data,"int: the number of height levels"
+b0d74,plasma_depth,data,"int: the recursion depth of plasma_map_generate"
+b0d78,plasma_map,data,"unsigned char *: the 640x480 height map of the planet surface"
+b0d7c,plasma_scale,data,"signed char: the roughness of the planet"
+e1504,plasma_rough,data,"int: plasma_scale * 8"
+b2f0c,plasma_temp_min,data,"int: the planet's lowest temperature"
+b2f10,plasma_temp_max,data,"int: its highest temperature"
+c169c,melee_class_count,data,"short: the number of ship classes available in the fleet editor"
+c169e,melee_edit_side,data,"unsigned short: the side whose fleet is being edited (0, 1)"
+c16a0,melee_catalogue_top,data,"unsigned short[2]: the first class shown in the catalogue of each side"
+c16a4,melee_class_info,data,"struct melee_class[27] (0x16 bytes: +0 sprite, +4 icon, +0x12 available = melee_classes, +0x14 cost)"
+c1904,melee_slot_pos,data,"struct point[25]: the screen positions of the fleet slots"
+e5fe0,melee_catalogue_offset,data,"short: the pixel offset of the scrolling catalogue"
+e5fe2,melee_catalogue_buttons,data,"unsigned short: buttons of the fleet screen counted from the end of ui_button_bar"
+23c20,gui_group_ptr,func,"&gui_groups[g] or 0; missed by Ghidra (guigrp2.c)"
+23c40,gui_group_set_flags,func,"set or clear flags of a group; missed by Ghidra (guigrp2.c)"
+23c90,gui_group_set_title,func,"the title of a group; its jump table... the one of gui_group_array_base follows it; missed by Ghidra (guigrp2.c)"
+3e0d0,melee_draw_world_rect,func,"a filled rectangle of world coordinates on the radar; missed by Ghidra (sprset.c)"
+3ef80,melee_time_string,func,"\"hh:mm:ss.t\" of a time in milliseconds into a static buffer; missed by Ghidra (mscene.c)"
+24450,widget2_set_flags_group,func,"missed by Ghidra (wset2.c)"
+24480,widget2_test_flags_group,func,"missed by Ghidra (wset2.c)"
+24590,slider_set_step_group,func,"falls through into slider_set_step; missed by Ghidra (wset3.c)"
+245b0,slider_set_step,func,"widget3 +0x10 (the visible range), redrawn when it changes; missed by Ghidra (wset3.c)"
+245e0,slider_get_step_group,func,"falls through into slider_get_step; missed by Ghidra (wset3.c)"
+24600,slider_get_step,func,"missed by Ghidra (wset3.c)"
+24610,slider_set_min_group,func,"falls through into slider_set_min; missed by Ghidra"
+24630,slider_set_min,func,"jumps into the tails after widget3_remove_last; missed by Ghidra"
+246d0,slider_get_min_group,func,"falls through into slider_get_min; missed by Ghidra (wset3b.c)"
+246f0,slider_get_min,func,"missed by Ghidra (wset3b.c)"
+248a0,slider_get_max_group,func,"falls through into slider_get_max; missed by Ghidra (wset3d.c)"
+248c0,slider_get_max,func,"missed by Ghidra (wset3d.c)"
+248d0,widget3_set_flags_group,func,"missed by Ghidra (wset3d.c)"
+24900,widget3_test_flags_group,func,"Ghidra: FUN_00024900 (wset3d.c)"
+24930,slider_set_label_group,func,"falls through into slider_set_label; missed by Ghidra (wset3d.c)"
+24950,slider_set_label,func,"widget3 +0x22; missed by Ghidra (wset3d.c)"
+24970,slider_ptr_group,func,"falls through into slider_ptr; missed by Ghidra"
+249b0,bar_set_min_group,func,"falls through into bar_set_min; missed by Ghidra"
+249d0,bar_set_min,func,"jumps into the tails after widget4_remove_last; missed by Ghidra"
+24a70,bar_get_min_group,func,"falls through into bar_get_min; missed by Ghidra (wset4.c)"
+24a90,bar_get_min,func,"missed by Ghidra (wset4.c)"
+24aa0,bar_set_value_group,func,"falls through into bar_set_value; missed by Ghidra"
+24b40,bar_get_value_group,func,"falls through into bar_get_value; missed by Ghidra (wset4b.c)"
+24b60,bar_get_value,func,"missed by Ghidra (wset4b.c)"
+24b70,bar_set_max_group,func,"falls through into bar_set_max; missed by Ghidra"
+24b90,bar_set_max,func,"jumps into the tails after widget4_remove_last; missed by Ghidra"
+24c30,bar_get_max_group,func,"falls through into bar_get_max; missed by Ghidra (wset4c.c)"
+24c50,bar_get_max,func,"missed by Ghidra (wset4c.c)"
+24c60,widget4_set_flags_group,func,"missed by Ghidra (wset4c.c)"
+24c90,widget4_test_flags_group,func,"missed by Ghidra (wset4c.c)"
+24cc0,bar_set_color_full_group,func,"falls through into bar_set_color_full; missed by Ghidra (wset4c.c)"
+24d10,bar_set_color_empty_group,func,"falls through into bar_set_color_empty; missed by Ghidra (wset4c.c)"
+24d60,bar_set_f26_group,func,"falls through into bar_set_f26; missed by Ghidra (wset4c.c)"
+24d80,bar_set_f26,func,"widget4 +0x26; missed by Ghidra (wset4c.c)"
+24da0,widget4_ptr_group,func,"falls through into widget4_ptr_n; missed by Ghidra (wset4c.c)"
+24dc0,widget4_ptr_n,func,"&dat_0e3748[n] without a check; missed by Ghidra (wset4c.c)"
+24df0,label_set_text,func,"widget5 +0x10, redrawn when it changes; label_set_text_group falls through into it; missed by Ghidra (wset5.c)"
+24e20,widget5_set_flags_group,func,"missed by Ghidra (wset5.c)"
+24e50,widget5_test_flags_group,func,"missed by Ghidra (wset5.c)"
+24e80,label_set_color_group,func,"falls through into label_set_color; missed by Ghidra (wset5.c)"
+24ea0,label_set_color,func,"widget5 +0x16; missed by Ghidra (wset5.c)"
+24ed0,label_set_bg_group,func,"falls through into label_set_bg; missed by Ghidra (wset5.c)"
+24ef0,label_set_bg,func,"widget5 +0x1A, compared with +0x16 (a bug of the original); missed by Ghidra (wset5.c)"
+24f20,label_set_f1e_group,func,"falls through into label_set_f1e; missed by Ghidra (wset5.c)"
+24f40,label_set_f1e,func,"widget5 +0x1E; missed by Ghidra (wset5.c)"
+24f60,widget5_ptr_group,func,"falls through into widget5_ptr_checked; missed by Ghidra"
+24f80,widget5_ptr_checked,func,"jumps into the tail at 0x2760E (widget5_ptr); missed by Ghidra"
+24fa0,widget6_set_flags_group,func,"missed by Ghidra (wset6.c)"
+24fd0,widget6_test_flags_group,func,"missed by Ghidra (wset6.c)"
+25000,widget6_set_f12_group,func,"falls through into widget6_set_f12; missed by Ghidra (wset6.c)"
+25020,widget6_set_f12,func,"widget6 +0x12; missed by Ghidra (wset6.c)"
+25040,widget6_ptr_group,func,"falls through into widget6_ptr_checked; missed by Ghidra"
+25060,widget6_ptr_checked,func,"jumps into the tail at 0x27C28 (widget6_ptr); missed by Ghidra"
+1d8c0,orbit_open_ship_crew,func,"the crew dialog of a ship slot (or the starbase upgrades for the starbase)"
+c1968,fleet_dir_name,data,"char *: ""FLEET"", the directory of HyperMelee fleet files (mfltdlg.c)"
+c196c,fleet_name,data,"char *: the 32-byte fleet name while a fleet file is saved or loaded (mfltdlg.c)"
+c1970,class_collision_kind,data,"unsigned char[]: the collision kind of each object class (f4b), or-ed for a pair: 4 pixel test, 6 a ray against a sprite, else none (mcollide.c)"
+2fd18,choice_rows,func,"not code: initialiser of the local array of submenu rows of melee_player_choice_loop (3 per player), put in _TEXT by wcc386"
+c132c,melee_devices,data,"struct [11] of 10 bytes: name (LEGEND.INI), button state function, kind (1-3 human, 4 remote, 5-7 computer), link (1 serial, 2 modem) (wip/plcfgwip.c)"
+c13c4,default_keys,data,"int [2][5]: the default keys of the two keyboard players (wip/plcfgwip.c)"
+b3340,gui_group_depth,data,"int: the number of open GUI groups (modal widget groups stacked)"
+e5368,gui_groups,data,"the stack of GUI groups (frame, saved screen, the first widget of each kind)"
+b332c,gui_pressed_kind,data,"the kind of the pressed widget, -1 = none"
+b3330,gui_pressed_index,data,"the index of the pressed widget"
+b335c,gui_draw_enabled,data,"GUI drawing enabled"
+19430,orbit_drag_clear,func,"clears the drag callback set by sub_019420; the jump table of orbit_view_handle_event follows it (wip/orbevwip.c)"
+1da50,orbit_open_site_transfer,func,"crew/RU dialog of the colony (widget 0x44, dialog 10) or of the dig site (dialog 11) (wip/orbopwip.c)"
+e14ac,orbit_upgrade_costs,data,"short[10]: costs of the upgrade rows of orbit_open_starbase_upgrades"
+b49bf,menu_object,data,"signed char: the object of the open verb menu / being examined, -1 = none"
+b4868,digsites_started,data,"unsigned: dig sites started (orbit dialog 9); story events switch on it"
+5f280,dialog_slot25_inits,func,"not code: the initialiser of the local array of sub_05f5a0 (dlg25.c), put in _TEXT in front of the first function"
+c28c0,pkt_key,data,"64-byte IPX packet SC3KEY: +0x0C short buttons, +0x0E int checksum"
+c2a00,pkt_info,data,"64-byte IPX packet SC3INFO: +0x0C object count, +0x0E short[6] of the view variables"
+c2a40,pkt_elem,data,"64-byte IPX packet SC3ELEM: +0x0C name[32], +0x2C old x, y, +0x34 velocity x, y"
+c28b8,net_desync_count,data,unsigned: HyperMelee checksum mismatches; above 3 both ships are destroyed
+c2c00,net_serial_peek,data,unsigned char: a byte read ahead from the modem/cable (0 = none)
+c2210,melee_view_angle,data,unsigned char: angle of the 3D battle view (0xC0)
+e8030,melee_iso_list,data,"struct {mobj *; short x, y;}[512]: projected objects of the 3D view"
+e9030,melee_iso_swap,data,8-byte swap temp of the sort of melee_iso_list
+af040,volume_items,data,6 records {char *label; char on; unsigned char vol} of ui_volume_control
+e1cd0,fleet_grid,data,struct ship *[6][5]: ships in the cells of the system view fleet window
+e2466,fleet_grid_marked,data,char[6][5]: cells inside the drag rectangle
+e2484,fleet_grid_selected,data,char[6][5]: selected cells
+b31d0,ship_icon_boxes,data,"struct {short x1, y1, x2, y2;}[29]: the box inside each ship icon"
+e2440,sv_window_fleet,data,"int: the fleet shown in the fleet window, -1 = none"
+e281e,sv_window_mode,data,"unsigned char: 0 none, 2 own fleet, 4 other side"
+e2434,sv_radar_fleet,data,"int: the fleet picked on the radar, -1 = none"
+e2404,sv_radar_planet,data,"int: index of the radar planet picked, -1 = none"
+e242c,sv_drag_x,data,int: where the drag started
+e2430,sv_drag_y,data,int: where the drag started
+b30b6,sv_drag_allowed,data,char: the drag started on the window of an own fleet
+b30bc,sv_marquee_active,data,char: the mouse moved 6 or more since the drag started
+e2400,fleet_column_count,data,int: number of race columns of the fleet window
+48d80,ship_ai_scan_targets,func,"was melee_read_ship_controls: fills the AI target slots (ship, crew pod/own object, threat, heavy object, ownerless object) and calls the AI routine at mship+0x43 (mshipai3.c)"
+154e0,draw_circle_tinted,func,"a midpoint circle in a colour; mode 2 first adds `add` to the pixels inside, each row once (galaxy map fuel range; wip/uivolwip.c)"
+2c1e0,fleet_no_side,func,"return -1, the tail of fleet_get_side; missed by Ghidra (fltside.c)"
+6a250,text_input_line,func,"edits a line in the current text context; missed by Ghidra, no callers (tinline.c)"
+10310,story_local_inits,func,"not code: the initialiser {0x1A2, 0x389} of a local array of sub_011fb0 (wip/storywp2.c), put in _TEXT by wcc386; the story module starts here"
+56120,choice_text_lookup,func,"the text of a node or a choice: from dialog_text_table (< 0x8000) or computed by a callback (choice.c)"
+48ad0,ship_ai_weapon_would_hit,func,"fires the weapon from a copy of the ship one step ahead: would any shot hit the target within range (mshipai4.c)"
+30350,sub_030350,func,"empty function, its ret is the shared (aligned) ret of ui_widget_draw_frame (uiframe.c)"
+e5fe4,melee_catalogue_step,data,"short: the scroll step of the fleet catalogue in pixels (2..12, a multiple of 4 while braking)"
+e5fe6,melee_catalogue_hilite,data,"short: the highlighted button of the fleet screen"
+c18f6,melee_catalogue_brake_dist,data,"unsigned short[]: the braking distance of the catalogue for each step / 4"
+14b00,interface_handle_hotkeys,func,"the keys every mode shares: PrtSc screenshot, F1 help, F2/F3 save/load, F4 volume, F5 race dialog 0xB, Esc mode 6, the game speed slider (ifkeys.c)"
+13fb0,palette_set_black,func,"sets one palette colour to black (wip/halfswip.c)"
